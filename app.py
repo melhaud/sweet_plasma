@@ -1,18 +1,55 @@
 import os
+import re
 import json
 import streamlit as st
 from openai import OpenAI
-import kuzu  # Replaced neo4j with kuzu
+import kuzu
 
-# --- Yandex AI Studio Configuration ---
 FOLDER_ID = os.getenv("YANDEX_FOLDER_ID", "your_folder_id_here")
 API_KEY = os.getenv("YANDEX_API_KEY", "your_api_key_here")
 
 MODEL_NAME = "deepseek-v4-flash/latest" 
 MODEL_URI = f"gpt://{FOLDER_ID}/{MODEL_NAME}"
 
-# --- Kuzu ---
 KUZU_DB_PATH = "./expert_db"
+
+METALLURGY_SYNONYMS = {
+    r"\bштейн\b": "matte ( metallurgy )",
+    r"\bПВП\b": "Flash Smelting Furnace",
+    r"\bпечь взвешенной плавки\b": "Flash Smelting Furnace",
+    r"\bкатолит\b": "catholyte",
+    r"\bанолит\b": "anolyte",
+    r"\bОИП\b": "Internal R&D Report (ОИП)",
+    r"\bтехногенный ангидрит\b": "technogenic gypsum / synthetic anhydrite"
+}
+
+def normalize_metallurgical_text(text: str) -> str:
+    for pattern, replacement in METALLURGY_SYNONYMS.items():
+        text = re.sub(pattern, replacement, text, flags=re.IGNORECASE)
+    return text
+
+ALLOWED_NODES = [
+    "Material",
+    "Process",
+    "Equipment",
+    "Parameter",
+    "Expert",
+    "Facility",
+    "Geography",
+    "ResearchObject"
+]
+
+ALLOWED_RELATIONSHIPS = [
+    "TREATS",
+    "PRODUCES",
+    "USES_EQUIPMENT",
+    "OPERATES_AT",
+    "LOCATED_IN",
+    "AUTHORED_BY",
+    "DESCRIBES",
+    "VALIDATES",
+    "CONTRADICTS"
+]
 
 client = OpenAI(
     api_key=API_KEY,
@@ -22,22 +59,16 @@ client = OpenAI(
 
 @st.cache_resource
 def init_kuzu():
-    """Initializes the embedded Kuzu database and sets up the required schema."""
     db = kuzu.Database(KUZU_DB_PATH)
     conn = kuzu.Connection(db)
-    
-    # Kuzu requires strict schemas. We create a generic Node table and a generic Rel table.
     try:
-        conn.execute("CREATE NODE TABLE Entity(name STRING, PRIMARY KEY(name));")
+        conn.execute("CREATE NODE TABLE Entity(name STRING, category STRING, PRIMARY KEY(name));")
     except Exception:
-        pass  # Table already exists
-        
+        pass
     try:
-        # We use a single relationship table called RELATION and store the edge type as a property
         conn.execute("CREATE REL TABLE RELATION(FROM Entity TO Entity, type STRING);")
     except Exception:
-        pass  # Table already exists
-        
+        pass
     return conn
 
 try:
@@ -46,26 +77,32 @@ except Exception as e:
     st.error(f"Failed to initialize Kuzu database: {e}")
     st.stop()
 
-# --- Helper Functions for Expert System ---
-def clean_llm_response(text):
-    """LLMs often wrap JSON or Cypher in markdown code blocks. This cleans them."""
+def clean_llm_response(text: str) -> str:
     text = text.strip()
     if text.startswith("```json"): text = text[7:]
     elif text.startswith("```cypher"): text = text[9:]
     elif text.startswith("```"): text = text[3:]
-    
     if text.endswith("```"): text = text[:-3]
     return text.strip()
 
-def extract_and_save_triples(text):
-    """Uses YandexGPT to extract Subject-Predicate-Object triples and saves to Kuzu."""
+def extract_and_save_triples(text: str) -> int:
+    normalized_text = normalize_metallurgical_text(text)
     prompt = f"""
-    You are a knowledge graph expert. Extract entities and relationships from the text below.
-    Return ONLY a valid JSON list of dictionaries. 
-    Each dictionary must have exactly three keys: 'subject', 'predicate', 'object'.
-    Make predicates UPPERCASE and use underscores (e.g., WORKS_FOR, LOCATED_IN).
-    
-    Text: "{text}"
+    You are a metallurgical knowledge graph expert. 
+    Pre-processed Text: "{normalized_text}"
+
+    Extract entities and relationships into a strict JSON list of dictionaries.
+    ALLOWED NODE CATEGORIES: {ALLOWED_NODES}
+    ALLOWED RELATIONSHIP TYPES: {ALLOWED_RELATIONSHIPS}
+
+    Each dictionary must have exactly these keys:
+    - 'subject': string
+    - 'subject_type': string (MUST be exactly one of the ALLOWED NODE CATEGORIES)
+    - 'predicate': string (MUST be exactly one of the ALLOWED RELATIONSHIP TYPES)
+    - 'object': string
+    - 'object_type': string (MUST be exactly one of the ALLOWED NODE CATEGORIES)
+
+    Return ONLY the raw JSON list. No markdown, no explanations.
     """
     
     response = client.chat.completions.create(
@@ -79,34 +116,51 @@ def extract_and_save_triples(text):
     try:
         triples = json.loads(raw_json)
     except json.JSONDecodeError:
-        st.error("Failed to parse LLM JSON response. Please try again.")
-        return []
+        st.error("Failed to parse LLM response.")
+        return 0
         
-    if triples:
-        for t in triples:
-            rel_type = t['predicate'].upper().replace(" ", "_").replace("-", "_")
+    inserted_count = 0
+    for t in triples:
+        subj_type = t.get('subject_type', 'Material')
+        obj_type = t.get('object_type', 'Material')
+        rel_type = t.get('predicate', 'TREATS')
+        
+        if subj_type not in ALLOWED_NODES: subj_type = "Material"
+        if obj_type not in ALLOWED_NODES: obj_type = "Material"
+        if rel_type not in ALLOWED_RELATIONSHIPS: rel_type = "TREATS"
+        
+        try:
+            conn.execute("MERGE (s:Entity {name: $subject})", {"subject": t['subject']})
+            conn.execute("MERGE (o:Entity {name: $object})", {"object": t['object']})
+            conn.execute("MATCH (s:Entity {name: $subject}) SET s.category = $category", 
+                         {"subject": t['subject'], "category": subj_type})
+            conn.execute("MATCH (o:Entity {name: $object}) SET o.category = $category", 
+                         {"object": t['object'], "category": obj_type})
+            conn.execute("""
+                MATCH (s:Entity {name: $subject})
+                MATCH (o:Entity {name: $object})
+                MERGE (s)-[r:RELATION {type: $predicate}]->(o)
+            """, {"subject": t['subject'], "object": t['object'], "predicate": rel_type})
+            inserted_count += 1
+        except Exception:
+            pass
             
-            # Kuzu Cypher: We MERGE the nodes, then MERGE the generic RELATION edge with a 'type' property
-            query = """
-            MERGE (s:Entity {name: $subject})
-            MERGE (o:Entity {name: $object})
-            MERGE (s)-[r:RELATION {type: $predicate}]->(o)
-            """
-            conn.execute(query, {
-                "subject": t['subject'], 
-                "object": t['object'], 
-                "predicate": rel_type
-            })
-    return triples
+    return inserted_count
 
-def query_graph_and_synthesize(question):
-    """GraphRAG Pipeline: Text -> Cypher -> DB -> Final Answer"""
-    # 1. Generate Cypher (Updated prompt to teach LLM about Kuzu's generic RELATION table)
+def query_graph_and_synthesize(question: str):
     cypher_prompt = f"""
     You are a Kuzu Cypher expert. Given a user question, write a Cypher query to answer it.
-    The graph contains nodes labeled 'Entity' with a 'name' property.
-    IMPORTANT: All relationships are stored in a single generic table called 'RELATION' with a string property 'type' (e.g., 'DEVELOPED', 'LOCATED_IN').
-    Example query: MATCH (s:Entity)-[r:RELATION]->(o:Entity) WHERE r.type = 'DEVELOPED' RETURN s.name, o.name
+    The graph contains nodes labeled 'Entity' with properties 'name' (STRING) and 'category' (STRING).
+    Allowed categories: {ALLOWED_NODES}
+    
+    All relationships are stored in a single generic table called 'RELATION' with a string property 'type'.
+    Allowed relationship types: {ALLOWED_RELATIONSHIPS}
+    
+    Example query to find what a process produces: 
+    MATCH (p:Entity)-[r:RELATION]->(m:Entity) 
+    WHERE p.category = 'Process' AND r.type = 'PRODUCES' 
+    RETURN p.name, m.name
+    
     Return ONLY the raw Cypher query string. No markdown, no explanations.
     Question: "{question}"
     """
@@ -118,19 +172,16 @@ def query_graph_and_synthesize(question):
     )
     cypher_query = clean_llm_response(cypher_response.choices[0].message.content)
     
-    # 2. Execute Cypher
     db_records = []
     try:
         result = conn.execute(cypher_query)
-        # Kuzu returns results row by row
         while result.has_next():
             db_records.append(result.get_next())
     except Exception as e:
         return f"Cypher execution failed: {str(e)}\nQuery was: {cypher_query}", cypher_query
 
-    # 3. Synthesize Answer
     synthesis_prompt = f"""
-    You are an expert system assistant. 
+    You are an expert metallurgical system assistant. 
     The user asked: "{question}"
     The database query returned this data: {str(db_records)}
     Provide a clear, natural language answer based ONLY on the database data.
@@ -144,28 +195,14 @@ def query_graph_and_synthesize(question):
     
     return final_response.choices[0].message.content, cypher_query
 
-# --- Test LLM Connection ---
-try:
-    print(f"Testing connection to: {MODEL_URI}")
-    response = client.chat.completions.create(
-        model=MODEL_URI,
-        messages=[{"role": "user", "content": "Hello"}],
-        max_tokens=5
-    )
-    print("✅ LLM Connection successful!")
-except Exception as e:
-    print(f"❌ LLM Connection failed: {e}")
-
-# --- Streamlit UI Setup ---
 st.set_page_config(page_title="Sweet Plasma Expert System", page_icon="🤖")
-st.title("🧠 Sweet Plasma Graph Expert System (Kùzu Edition)")
+st.title("🧠 Sweet Plasma Graph Expert System")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
 tab_chat, tab_ingest = st.tabs(["🔍 Chat with Expert System", "📥 Ingest Knowledge"])
 
-# GraphRAG chat
 with tab_chat:
     for message in st.session_state.messages:
         with st.chat_message(message["role"]):
@@ -177,7 +214,7 @@ with tab_chat:
             st.markdown(prompt)
 
         with st.chat_message("assistant"):
-            with st.spinner("Querying Kùzu and reasoning..."):
+            with st.spinner("Querying and reasoning..."):
                 full_response, cypher_used = query_graph_and_synthesize(prompt)
             
             st.markdown(full_response)
@@ -186,21 +223,17 @@ with tab_chat:
 
         st.session_state.messages.append({"role": "assistant", "content": full_response})
 
-# --- Tab 2: Knowledge Ingestion ---
 with tab_ingest:
     st.subheader("Add Knowledge to the Graph")
     text_input = st.text_area(
         "Paste unstructured text here:", 
         height=200,
-        placeholder="Example: Albert Einstein developed the theory of relativity. He was born in Ulm, Germany."
+        placeholder="Example: В печи взвешенной плавки (ПВП) сульфидный концентрат плавится с образованием штейна..."
     )
     
-    if st.button("Extract & Save to Kùzu"):
+    if st.button("Extract & Save"):
         if text_input:
-            with st.spinner("YandexGPT is extracting entities..."):
-                triples = extract_and_save_triples(text_input)
-            
-            if triples:
-                st.success(f"Successfully extracted and saved {len(triples)} relationships to embedded Kùzu DB!")
-                st.json(triples)
-                st.info("💡 Tip: Switch to the 'Chat' tab to ask questions about this embedded graph data.")
+            with st.spinner("Processing and saving to graph..."):
+                count = extract_and_save_triples(text_input)
+            if count > 0:
+                st.success(f"Successfully processed and saved {count} relationships to the database.")
