@@ -5,7 +5,7 @@ from openai import OpenAI
 FOLDER_ID = os.getenv("YANDEX_FOLDER_ID", "your_folder_id_here")
 API_KEY = os.getenv("YANDEX_API_KEY", "your_api_key_here")
 
-MODEL_NAME = "yandexgpt-5-pro" 
+MODEL_NAME = "yandexgpt-5-pro" # os.getenv("MODEL_NAME", "model_name")
 MODEL_URI = f"gpt://{FOLDER_ID}/{MODEL_NAME}"
 
 client = OpenAI(
