@@ -1,0 +1,1667 @@
+.
+├── tree.txt
+├── Доклады
+│   ├── Доклад_Вострикова Н.М.pdf
+│   ├── Доклад_Вязовой О.Н.pdf
+│   ├── Доклад_Луканина М.А.pdf
+│   ├── Доклад_Новожилова О.С.pdf
+│   ├── Доклад_Румянцев А.Е.pdf
+│   ├── Доклад_Федосеев А.В.pdf
+│   ├── НДС Комсомольский.pdf
+│   ├── Переработка рудных образований океана - Цымбулов Л.Б. Институт Гипроникель-16-06-2024.pptx
+│   ├── Преза Рудник 2025.pptx
+│   ├── Презентация для  научного совета.pptx
+│   ├── Презентация Измерение НДС Техсовет.pdf
+│   ├── Презентация Тяпкина ПА.pptx
+│   ├── Прогнозирование_участков_концентрации_напряжений_в_массиве_горных.pptx
+│   ├── Техсовет по геомеханике,презентация Кулагин А.Д. рудоспуски.pdf
+│   ├── Трофимов А.В. Опыт создания блочных геомеханических моделей в ГГИС.pdf
+│   └── Тяпкина ПА_Пермь_Зимняя школа.pdf
+├── Журналы
+│   ├── Горная промышленность
+│   │   ├── 2024
+│   │   │   ├── ГП № 1-2024.pdf
+│   │   │   ├── ГП № 2-2024.pdf
+│   │   │   ├── ГП № 3-2024.pdf
+│   │   │   ├── ГП № 4-2024.pdf
+│   │   │   ├── ГП № 5-2024.pdf
+│   │   │   └── ГП № 6-2024.pdf
+│   │   ├── 2025
+│   │   │   ├── ГП № 1-2025.pdf
+│   │   │   ├── ГП № 2-2025.pdf
+│   │   │   ├── ГП № 3-2025.pdf
+│   │   │   ├── ГП № 4-2025.pdf
+│   │   │   ├── ГП № 5-2025.pdf
+│   │   │   └── ГП № 6-2025.pdf
+│   │   └── 2026
+│   │       ├── ГП №1_2026_d.pdf
+│   │       └── ГП № 2_2026_d.pdf
+│   ├── Горный журнал
+│   │   ├── 2024
+│   │   │   ├── № 01_24.pdf
+│   │   │   ├── № 02_24.pdf
+│   │   │   ├── № 03_24.pdf
+│   │   │   ├── № 04_24.pdf
+│   │   │   ├── № 05_24.pdf
+│   │   │   ├── № 06_24.pdf
+│   │   │   ├── № 07_24.pdf
+│   │   │   ├── № 08_24.pdf
+│   │   │   ├── № 09_24.pdf
+│   │   │   ├── № 10_24.pdf
+│   │   │   ├── № 11_24.pdf
+│   │   │   └── № 12_24.pdf
+│   │   ├── 2025
+│   │   │   ├── ГЖ_01_25.pdf
+│   │   │   ├── ГЖ_02_25.pdf
+│   │   │   ├── ГЖ_03_25.pdf
+│   │   │   ├── ГЖ_04_25.pdf
+│   │   │   ├── ГЖ_05_25.pdf
+│   │   │   ├── ГЖ_06_25.pdf
+│   │   │   ├── ГЖ_07_25.pdf
+│   │   │   ├── ГЖ_08_25.pdf
+│   │   │   ├── ГЖ_09_25.pdf
+│   │   │   ├── ГЖ_10_25.pdf
+│   │   │   ├── ГЖ_11_25.pdf
+│   │   │   └── ГЖ_12_25.pdf
+│   │   └── 2026
+│   │       ├── Гж 01_26.pdf
+│   │       ├── Гж 02_26.pdf
+│   │       ├── Гж 03_26.pdf
+│   │       └── Гж 04_26.pdf
+│   ├── Обогащение руд
+│   │   ├── 2018
+│   │   │   ├── ОР 01_18.pdf
+│   │   │   ├── ОР 02_18.pdf
+│   │   │   ├── ОР 03_18.pdf
+│   │   │   ├── ОР 04_18.pdf
+│   │   │   ├── ОР 05_18.pdf
+│   │   │   └── ОР 06_18.pdf
+│   │   ├── 2019
+│   │   │   ├── OР 02_19.pdf
+│   │   │   ├── OР 06_19.pdf
+│   │   │   ├── ОР 01_19.pdf
+│   │   │   ├── ОР 03_19.pdf
+│   │   │   ├── ОР 04_19.pdf
+│   │   │   └── ОР 05_19.pdf
+│   │   ├── 2020
+│   │   │   ├── OР 02_20.pdf
+│   │   │   ├── ОР 01_20.pdf
+│   │   │   ├── ОР 03_20.pdf
+│   │   │   ├── ОР 04_20.pdf
+│   │   │   ├── ОР 05_20.pdf
+│   │   │   └── ОР 06_20.pdf
+│   │   ├── 2021
+│   │   │   ├── ОР №1-2021.pdf
+│   │   │   ├── ОР №2-2021.pdf
+│   │   │   ├── ОР №3-2021.pdf
+│   │   │   ├── ОР №4-2021.pdf
+│   │   │   ├── ОР №5-2021.pdf
+│   │   │   └── ОР №6-2021.pdf
+│   │   ├── 2022
+│   │   │   ├── ОР № 01_22.pdf
+│   │   │   ├── ОР № 02_22.pdf
+│   │   │   ├── ОР № 03_22.pdf
+│   │   │   ├── ОР № 04_22.pdf
+│   │   │   ├── ОР № 05_22.pdf
+│   │   │   └── ОР № 06_22.pdf
+│   │   ├── 2023
+│   │   │   ├── ОР № 01-23.pdf
+│   │   │   ├── ОР № 02-23.pdf
+│   │   │   ├── ОР № 03-23.pdf
+│   │   │   ├── ОР № 04-23.pdf
+│   │   │   ├── ОР № 05-23.pdf
+│   │   │   └── ОР № 06-23.pdf
+│   │   ├── 2024
+│   │   │   ├── ОР № 1-24.pdf
+│   │   │   ├── ОР № 2-24.pdf
+│   │   │   ├── ОР № 3-24.pdf
+│   │   │   ├── ОР № 4-24.pdf
+│   │   │   ├── ОР № 5-24.pdf
+│   │   │   └── ОР № 6-24.pdf
+│   │   ├── 2025
+│   │   │   ├── ОР 01_25.pdf
+│   │   │   ├── ОР 02_25.pdf
+│   │   │   ├── ОР 03_25.pdf
+│   │   │   ├── ОР 04_25.pdf
+│   │   │   ├── ОР 05_25.pdf
+│   │   │   └── ОР 06_25.pdf
+│   │   └── 2026
+│   │       ├── ОР 01_26.pdf
+│   │       └── ОР 02_26.pdf
+│   └── Цветные металлы
+│       ├── 2003
+│       │   ├── 01_2003_cm.pdf
+│       │   ├── 02_2003_cm.pdf
+│       │   ├── 03_2003_cm.pdf
+│       │   ├── 04_2003_cm.pdf
+│       │   ├── 05_2003_cm.pdf
+│       │   ├── 06_2003_cm-поведение цветных металлов привосс..pdf
+│       │   ├── 07_2003_cm.pdf
+│       │   ├── 08-09_2003_cm.pdf
+│       │   ├── 10_2003_cm.pdf
+│       │   ├── 11_2003_cm.pdf
+│       │   └── 12_2003_cm.pdf
+│       ├── 2003-2
+│       │   ├── 05_2003_cm-sp.pdf
+│       │   ├── 06_2003_cm-sp.pdf
+│       │   └── 2003_CM-MJ-sp.pdf
+│       ├── 2004
+│       │   ├── 01_2004_cm.pdf
+│       │   ├── 02_2004_cm.pdf
+│       │   ├── 03_2004_cm.pdf
+│       │   ├── 04_2004_cm.pdf
+│       │   ├── 05_2004_cm.pdf
+│       │   ├── 06_2004_cm.pdf
+│       │   ├── 07_2004_cm-непрерывное конвертирование.pdf
+│       │   ├── 08_2004_cm.pdf
+│       │   ├── 09_2004_cm.pdf
+│       │   ├── 10_2004_cm.pdf
+│       │   ├── 11_2004_cm.pdf
+│       │   └── 12_2004_cm-гипроникель.pdf
+│       ├── 2005
+│       │   ├── 01_2005_cm.pdf
+│       │   ├── 02_2005_cm.pdf
+│       │   ├── 03_2005_CM.pdf
+│       │   ├── 04_2005_CM.pdf
+│       │   ├── 05-06_2005_cm.pdf
+│       │   ├── 07_2005_Cm.pdf
+│       │   ├── 08_2005_CM.pdf
+│       │   ├── 09_2005_CM.pdf
+│       │   ├── 10_2005_CM.pdf
+│       │   ├── 11_2005_cm.pdf
+│       │   ├── 12_2005_cm.pdf
+│       │   ├── CM_05_05_BAZ_PDF.pdf
+│       │   ├── CM_05_kazahmys-пв.pdf
+│       │   ├── CM_10_2005sp.pdf
+│       │   └── Cm_Se_10_2005.pdf
+│       ├── 2005-2
+│       │   ├── 01_2005_cm.pdf
+│       │   ├── 02_2005_cm.pdf
+│       │   ├── 03_2005_CM.pdf
+│       │   ├── 04_2005_CM.pdf
+│       │   ├── 05-06_2005_cm.pdf
+│       │   ├── 07_2005_Cm.pdf
+│       │   ├── 08_2005_CM.pdf
+│       │   ├── 09_2005_CM.pdf
+│       │   ├── 10_2005_CM.pdf
+│       │   ├── 11_2005_cm.pdf
+│       │   ├── 12_2005_cm.pdf
+│       │   ├── CM_05_05_BAZ_PDF.pdf
+│       │   ├── CM_05_kazahmys.pdf
+│       │   ├── CM_10_2005sp.pdf
+│       │   ├── Cm_Se_10_2005.pdf
+│       │   └── Инструкция.doc.lnk.doc
+│       ├── 2006
+│       │   ├── CM_01_2006.pdf
+│       │   ├── CM_02_2006.pdf
+│       │   ├── CM_03_2006.pdf
+│       │   ├── CM_04_2006-про берилий.pdf
+│       │   ├── CM_05_2006-распредиление примесей при плавке в печах ванюкова.pdf
+│       │   ├── CM_06_2006.pdf
+│       │   ├── CM_07_2006-влияние CaO на барботирование.pdf
+│       │   ├── CM_08_2006.pdf
+│       │   ├── CM_09_200-Сu-Ni  при окислении.pdf
+│       │   ├── CM_10_2006-наша группаЭП-03.pdf
+│       │   ├── CM_11_2006-обеднение.pdf
+│       │   └── CM_12_2006.pdf
+│       ├── 2007
+│       │   ├── CM_01_2007.pdf
+│       │   ├── CM_02_2007.pdf
+│       │   ├── CM_03_2007.pdf
+│       │   ├── CM_04_2007.pdf
+│       │   ├── CM_05_2007.pdf
+│       │   ├── CM_06_2007.pdf
+│       │   ├── CM_07_2007.pdf
+│       │   ├── CM_08_2007.PDF
+│       │   ├── CM_09_2007.pdf
+│       │   ├── CM-10_2007.pdf
+│       │   ├── CM_11_2007.pdf
+│       │   └── CM_12_2007.pdf
+│       ├── 2008
+│       │   ├── CM_01_2008.pdf
+│       │   ├── CM_02_2008.pdf
+│       │   ├── CM_03_2008.pdf
+│       │   ├── CM_04_2008.pdf
+│       │   ├── CM_05_2008.pdf
+│       │   ├── CM_11_2008.pdf
+│       │   └── CM_12_2008.pdf
+│       ├── 2009
+│       │   ├── CM_01_09.pdf
+│       │   ├── CM_02_09.pdf
+│       │   ├── CM_03_09.pdf
+│       │   ├── CM_04_09.pdf
+│       │   ├── CM_05_09.zip.001
+│       │   ├── CM_05_09.zip.002
+│       │   ├── CM_06_09.pdf
+│       │   ├── CM_06_09.zip.001
+│       │   ├── CM_06_09.zip.002
+│       │   ├── CM_07_09.pdf
+│       │   ├── CM_08_09.pdf
+│       │   ├── CM_09_09.pdf
+│       │   ├── CM_09_09.rar
+│       │   ├── CM_10_09.pdf
+│       │   └── CM_12_09.pdf
+│       ├── 2010
+│       │   ├── CM_01_10.pdf
+│       │   ├── CM_02_SP_10.pdf
+│       │   ├── CM_03_10.pdf
+│       │   ├── CM_04_10.pdf
+│       │   ├── CM_05_10.pdf
+│       │   ├── CM_06_10.pdf
+│       │   ├── CM_07_10.pdf
+│       │   ├── CM_08_10.pdf
+│       │   ├── CM_09_10.rar
+│       │   ├── CM_10_10.pdf
+│       │   ├── CM_11_10.pdf
+│       │   └── CM_12_10.pdf
+│       ├── 2011
+│       │   ├── CM_01_11.pdf
+│       │   ├── CM_03_11.rar
+│       │   ├── CM_04_11.pdf
+│       │   ├── CM_05_11.pdf
+│       │   ├── CM_06_11.pdf
+│       │   ├── CM_07_11.pdf
+│       │   ├── CM_08-09_MJ_SP_11.part1.rar
+│       │   ├── CM_08-09_MJ_SP_11.part2.rar
+│       │   ├── CM_10_11.pdf
+│       │   ├── CM_11_11.pdf
+│       │   ├── CM_12_11.part1.rar
+│       │   ├── CM_12_11.part2.rar
+│       │   ├── CM_MJ_02_SP_11.part1.rar
+│       │   └── CM_MJ_02_SP_11.part2.rar
+│       ├── 2012
+│       │   ├── CM_01_12.pdf
+│       │   ├── CM_01_13.pdf
+│       │   ├── CM_02_12.pdf
+│       │   ├── CM_03_12.pdf
+│       │   ├── CM_04_12.rar
+│       │   ├── CM_05_12.pdf
+│       │   ├── CM_06_12.pdf
+│       │   ├── CM_07_12.pdf
+│       │   ├── CM_08_12.pdf
+│       │   ├── CM_09_12.part1.rar
+│       │   ├── CM_09_12.part2.rar
+│       │   ├── CM_10_12.pdf
+│       │   ├── CM_11_12.pdf
+│       │   └── CM_12_12.rar
+│       ├── 2013
+│       │   ├── CM_01_13.pdf
+│       │   ├── CM_02_13.pdf
+│       │   ├── CM_03_13.pdf
+│       │   ├── CM_04_13.pdf
+│       │   ├── CM_05_13.pdf
+│       │   ├── CM_06_13.pdf
+│       │   ├── CM_07_13.pdf
+│       │   ├── CM_08_13.pdf
+│       │   ├── CM_09_13.pdf
+│       │   ├── CM_10_13.pdf
+│       │   ├── CM_11_13.pdf
+│       │   └── CM_12_13.pdf
+│       ├── 2014
+│       │   ├── CM_01_14.pdf
+│       │   ├── CM_02_14 (2).pdf
+│       │   ├── CM_03_14.pdf
+│       │   ├── CM_04_14.pdf
+│       │   ├── CM_05_14.pdf
+│       │   ├── CM_06_14.pdf
+│       │   ├── CM_07_14.pdf
+│       │   ├── CM_08_14.pdf
+│       │   ├── CM_09_14.pdf
+│       │   ├── CM_10_14.pdf
+│       │   ├── CM_11_14.pdf
+│       │   └── CM_12_14.pdf
+│       ├── 2015
+│       │   ├── CM_01_15.pdf
+│       │   ├── CM_02_15.pdf
+│       │   ├── CM_03_15.pdf
+│       │   ├── CM_04_15.pdf
+│       │   ├── CM_05_15.pdf
+│       │   ├── CM_06_15.pdf
+│       │   ├── CM_06_15.rar
+│       │   ├── CM_07_15.pdf
+│       │   ├── CM_08_15.pdf
+│       │   ├── CM_09_15.pdf
+│       │   ├── CM_10_15.pdf
+│       │   ├── CM_11_15.pdf
+│       │   └── CM_12_15.pdf
+│       ├── 2016
+│       │   ├── 89 Об утверждении нового состава ЭК.pdf
+│       │   ├── CM_01_16 (3).pdf
+│       │   ├── CM_02_16.pdf
+│       │   ├── CM_03_16.pdf
+│       │   ├── CM_04_16.pdf
+│       │   ├── CM_05_16.pdf
+│       │   ├── CM_06_16.pdf
+│       │   ├── CM_07_16.pdf
+│       │   ├── CM_08_16 (2).pdf
+│       │   ├── CM_09_16.pdf
+│       │   ├── CM_10_16.pdf
+│       │   ├── CM_11_16.pdf
+│       │   ├── CM_12_16.pdf
+│       │   └── demin1.pdf
+│       ├── 2017
+│       │   ├── CM_01_17.pdf
+│       │   ├── CM_02_17.pdf
+│       │   ├── CM_03_17.pdf
+│       │   ├── CM_04_17.pdf
+│       │   ├── CM_05_17 (2).pdf
+│       │   ├── CM_06_17.pdf
+│       │   ├── CM_07_17.pdf
+│       │   ├── CM_08_17.pdf
+│       │   ├── CM_09_17.pdf
+│       │   ├── CM_10_17.pdf
+│       │   ├── CM_11_17.pdf
+│       │   └── CM_12_17.pdf
+│       ├── 2018
+│       │   ├── CM_01_18.pdf
+│       │   ├── CM_02_18.pdf
+│       │   ├── CM_03_18.pdf
+│       │   ├── CM_04_18.pdf
+│       │   └── CM_05_18.pdf
+│       ├── 2018-все
+│       │   ├── ЦМ №10-2018.pdf
+│       │   ├── ЦМ №11-2018.pdf
+│       │   ├── ЦМ №1-2018.pdf
+│       │   ├── ЦМ №12-2018.pdf
+│       │   ├── ЦМ №2-2018.pdf
+│       │   ├── ЦМ №3-2018.pdf
+│       │   ├── ЦМ №4-2018.pdf
+│       │   ├── ЦМ №5-2018.pdf
+│       │   ├── ЦМ №6-2018.pdf
+│       │   ├── ЦМ № 7-2018.pdf
+│       │   ├── ЦМ №8 - 2018.pdf
+│       │   └── ЦМ № 9-2018.pdf
+│       ├── 2019
+│       │   ├── ЦМ № 10-2019.pdf
+│       │   ├── ЦМ № 11-2019.pdf
+│       │   ├── ЦМ № 1-2019.pdf
+│       │   ├── ЦМ № 12-2019.pdf
+│       │   ├── ЦМ № 2-2019.pdf
+│       │   ├── ЦМ № 3-2019.pdf
+│       │   ├── ЦМ № 4-2019.pdf
+│       │   ├── ЦМ № 5-2019.pdf
+│       │   ├── ЦМ № 6-2019.pdf
+│       │   ├── ЦМ № 7-2019.pdf
+│       │   ├── ЦМ № 8-2019.pdf
+│       │   └── ЦМ № 9-2019.pdf
+│       ├── 2020
+│       │   ├── ЦМ № 10-2020.pdf
+│       │   ├── ЦМ № 11-2020.pdf
+│       │   ├── ЦМ № 1-2020.pdf
+│       │   ├── ЦМ № 12 -2020.pdf
+│       │   ├── ЦМ № 2-2020.pdf
+│       │   ├── ЦМ № 3 -2020.pdf
+│       │   ├── ЦМ № 4-2020.pdf
+│       │   ├── ЦМ № 5-2020.pdf
+│       │   ├── ЦМ № 6 - 2020.pdf
+│       │   ├── ЦМ № 7- 2020.pdf
+│       │   ├── ЦМ № 8 - 2020.pdf
+│       │   └── ЦМ № 9-2020.pdf
+│       ├── 2021
+│       │   ├── ЦМ 01_21.pdf
+│       │   ├── ЦМ 02_21.pdf
+│       │   ├── ЦМ 03_21.pdf
+│       │   ├── ЦМ 04_21.pdf
+│       │   ├── ЦМ 05_21.pdf
+│       │   ├── ЦМ 06_21.pdf
+│       │   ├── ЦМ 07_21.pdf
+│       │   ├── ЦМ 08_21.pdf
+│       │   ├── ЦМ 09_21.pdf
+│       │   ├── ЦМ 10_21.pdf
+│       │   ├── ЦМ 11_21.pdf
+│       │   └── ЦМ 12_21.pdf
+│       ├── 2022
+│       │   ├── ЦМ 01-22.pdf
+│       │   ├── ЦМ 02-22.pdf
+│       │   ├── ЦМ 03-22.pdf
+│       │   ├── ЦМ 04-22.pdf
+│       │   ├── ЦМ 05-22.pdf
+│       │   ├── ЦМ 06-22.pdf
+│       │   ├── ЦМ 07-22.pdf
+│       │   ├── ЦМ 08-22.pdf
+│       │   ├── ЦМ 09-22.pdf
+│       │   ├── ЦМ 10-22.pdf
+│       │   └── ЦМ 11-22.pdf
+│       ├── 2023
+│       │   ├── ЦМ № 01-23.pdf
+│       │   ├── ЦМ № 02-23.pdf
+│       │   ├── ЦМ № 03-23.pdf
+│       │   ├── ЦМ № 04-23.pdf
+│       │   ├── ЦМ № 05-23.pdf
+│       │   ├── ЦМ № 06-23.pdf
+│       │   ├── ЦМ № 07-23.pdf
+│       │   ├── ЦМ № 08-23.pdf
+│       │   ├── ЦМ № 09-23.pdf
+│       │   ├── ЦМ № 10-23.pdf
+│       │   ├── ЦМ № 11-23.pdf
+│       │   └── ЦМ № 12-23.pdf
+│       ├── 2024
+│       │   ├── ЦМ № 01-24.pdf
+│       │   ├── ЦМ № 01_25.pdf
+│       │   ├── ЦМ № 02-24.pdf
+│       │   ├── ЦМ № 03-24.pdf
+│       │   ├── ЦМ № 04-24.pdf
+│       │   ├── ЦМ № 05-24.pdf
+│       │   ├── ЦМ № 06-24.pdf
+│       │   ├── ЦМ № 07-24.pdf
+│       │   ├── ЦМ № 08-24.pdf
+│       │   ├── ЦМ № 09-24.pdf
+│       │   ├── ЦМ № 10-24.pdf
+│       │   ├── ЦМ № 11-24.pdf
+│       │   └── ЦМ № 12-24.pdf
+│       └── 2025
+│           ├── ЦМ № 01_25.pdf
+│           ├── ЦМ № 02_25.pdf
+│           ├── ЦМ № 03_25.pdf
+│           ├── ЦМ № 04_25.pdf
+│           ├── ЦМ № 05_25.pdf
+│           ├── ЦМ № 06_25.pdf
+│           └── ЦМ № 07_25.pdf
+├── Материалы конференций
+│   ├── 1schlesinger_m_e_extractive_metallurgy_of_copper.pdf
+│   ├── 4th International Symposium on High-Temperature Metallurgical Processing.pdf
+│   ├── ALTA
+│   │   ├── 2002
+│   │   │   └── ALTA-Ni-Co-2002-Proceedings.pdf
+│   │   ├── 2006
+│   │   │   └── ALTA-Ni-Co-2006-Proceedings.pdf
+│   │   ├── 2011
+│   │   │   └── ALTA 2011 Ni-Co-Cu Proceedings.pdf
+│   │   ├── 2012
+│   │   │   ├── ALTA Ni-Co-Cu 2012 E-Doc.pdf
+│   │   │   └── PO 529 Gipronickel.pdf
+│   │   ├── 2013
+│   │   │   └── ALTA Ni-Co-Cu 2013 Proceedings.pdf
+│   │   ├── ALTA-2022-NCC-Opening-Address-Nickel-Institute.pdf
+│   │   └── AN ENGINEERING MODEL FOR INNOVATION IN THE MINING INDUSTRY.pdf
+│   ├── Andrew_Mitchell_Wood Mackenzie Краткий обзор Ni рынка.pdf
+│   ├── Aurelien_Louis_Горная промышленность в Новой Каледонии.pdf
+│   ├── Barclays-Cu-substitution-11feb11.pdf
+│   ├── Bertrand_Madelin_Eramet - Перспектива промышленности.pdf
+│   ├── Copper
+│   │   ├── 16451123.pdf
+│   │   ├── 289621.pdf
+│   │   └── annual_data.pdf
+│   ├── Copper 2010
+│   │   ├── Copper_2010_Volume_1_rev_2.pdf
+│   │   ├── Copper_2010_Volume_2_rev_2.pdf
+│   │   ├── Copper_2010_Volume_3_2nd_Edition.pdf
+│   │   ├── Copper_2010_Volume_4_rev_2.pdf
+│   │   ├── Copper_2010_Volume_5_rev_2.pdf
+│   │   ├── Copper_2010_Volume_6_rev_2.pdf
+│   │   └── Copper_2010_Volume_7_rev_2.pdf
+│   ├── Copper 2013, 1-4 декабря, Чили
+│   │   ├── INDICE GENERAL PROCEEDINGS.pdf
+│   │   ├── VOLUMEN III.pdf
+│   │   ├── Volumen II.pdf
+│   │   ├── VOLUMEN I.pdf
+│   │   ├── Volumen IV.pdf
+│   │   ├── Volumen VII.pdf
+│   │   ├── Volumen VI.pdf
+│   │   ├── Volumen V.pdf
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 1.docx
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 2.docx
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 3.docx
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 4.docx
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 5.docx
+│   │   ├── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 6.docx
+│   │   └── М-ЛЫ КОНФЕРЕНЦИИ ПО МЕДИ Том 7.docx
+│   ├── Copyright_letter_Письмо об авторском праве (на материалы презентации).pdf
+│   ├── Corrosion Atlas
+│   │   ├── 9780128187616 Corrosion Atlas 2019.pdf
+│   │   ├── 9780323858502 Corrosion Atlas 2021.PDF
+│   │   └── corrosion-atlas.pdf
+│   ├── Flotation_Plant_Optimisation
+│   │   └── Flotation_Plant_Optimisation_S25.pdf
+│   ├── Frederic_Descombes_Юридические аспекты работы горных предприятий в Новой Каледонии.pdf
+│   ├── Handbook of Flotation Reagents_ Chemistry, Theory and Practice
+│   │   ├── 86580253-Handbook-of-Flotation-Reagents.pdf
+│   │   └── Handbook of Flotation Reagents_ Chemistry, Theory and Practice.pdf
+│   ├── Intierra-Copper Briefing Report_June 2012.pdf
+│   ├── Jim_Lennon_Обзор Ni рынка.pdf
+│   ├── Mathieu_Hanaut_Реализация проекта от строительства до ввода в эксплуатацию.pdf
+│   ├── New Caledonia Nickel Conference, июль 2013
+│   │   ├── Andrew_Mitchell_Wood Mackenzie Краткий обзор Ni рынка.pdf
+│   │   ├── Aurelien_Louis_Горная промышленность в Новой Каледонии.pdf
+│   │   ├── Bertrand_Madelin_Eramet - Перспектива промышленности.pdf
+│   │   ├── Copyright_letter_Письмо об авторском праве (на материалы презентации).pdf
+│   │   ├── Frederic_Descombes_Юридические аспекты работы горных предприятий в Новой Каледонии.pdf
+│   │   ├── Jim_Lennon_Обзор Ni рынка.pdf
+│   │   ├── Mathieu_Hanaut_Реализация проекта от строительства до ввода в эксплуатацию.pdf
+│   │   ├── Nicole_Roocke_Обзор никелевой промышленности Западной Австралии.pdf
+│   │   ├── Nikhil_Shah_Потенциальные узкие места по Ni ресурсам.pdf
+│   │   ├── Nils_Voermann_Ni Производство - К проектной мощности и выше.pdf
+│   │   ├── Peter_Hancock_Koniambo Ni - От мечты к реальности.pdf
+│   │   ├── Peter_Johnston_Glencore - Общий обзор.pdf
+│   │   ├── Pierre_GUGLIERMINA_SLN-Eramet - Общий обзор.pdf
+│   │   ├── Program_Общая программа конференции.pdf
+│   │   ├── Ricardo__Rodriguez_de_Carvalho_Vale - Общий обзор.pdf
+│   │   ├── Richard_Dodd_ABB- Содержание и техническое обслуживание производства по части электрики.pdf
+│   │   ├── Stuart_Macnaughton_ValeGoro Новая Каледония - Общий обзор.pdf
+│   │   └── Tony_Keating_Пример общего характера по переработке латеритных руд.pdf
+│   ├── Nicole_Roocke_Обзор никелевой промышленности Западной Австралии.pdf
+│   ├── Nikhil_Shah_Потенциальные узкие места по Ni ресурсам.pdf
+│   ├── Nils_Voermann_Ni Производство - К проектной мощности и выше.pdf
+│   ├── Peter_Hancock_Koniambo Ni - От мечты к реальности.pdf
+│   ├── Peter_Johnston_Glencore - Общий обзор.pdf
+│   ├── Pierre_GUGLIERMINA_SLN-Eramet - Общий обзор.pdf
+│   ├── Proccedings_Non-Ferrous Metals 2013.pdf
+│   ├── Program_Общая программа конференции.pdf
+│   ├── Ricardo__Rodriguez_de_Carvalho_Vale - Общий обзор.pdf
+│   ├── Richard_Dodd_ABB- Содержание и техническое обслуживание производства по части электрики.pdf
+│   ├── Stuart_Macnaughton_ValeGoro Новая Каледония - Общий обзор.pdf
+│   ├── The 14th AusIMM Mill Operators’ Conference 2018
+│   │   ├── The 14th AusIMM Mill Operators’ Conference 2018.pdf
+│   │   └── Оглавление The 14th AusIMM Mill Operators’ Conference 2018.pdf
+│   ├── Tony_Keating_Пример общего характера по переработке латеритных руд.pdf
+│   ├── XX Международная Черняевская конференция по химии, аналитике и технологии платиновых металлов.pdf
+│   ├── Бабаева СФ._ОКЕАН РЕСУРСЫ И ПЕРСПЕКТИВЫ ИХ ОСВОЕНИЯ .doc
+│   ├── Источники данных о меди
+│   │   ├── Antaike-China
+│   │   │   ├── Antaike-2010
+│   │   │   │   ├── Antaike-Chinese_Copper_Quarterly_Q32010.pdf
+│   │   │   │   ├── Antaike-Chinese_Cu_Quarterly_Q2-2010.pdf
+│   │   │   │   ├── Antaike-Chinese_Cu_Quarterly_Q409.pdf
+│   │   │   │   ├── Antaike-Chinese_Cu_Quarterly_Q4-2010.pdf
+│   │   │   │   └── Antaike-Cu-Ni-Dec09-156.pdf
+│   │   │   ├── Antaike-2011
+│   │   │   │   ├── Antaike-2011-Cu report.pdf
+│   │   │   │   ├── Antaike-Chinese_Copper_Quarterly_Q12011.pdf
+│   │   │   │   ├── Antaike-Cu-Nov2011-179.pdf
+│   │   │   │   ├── Antaike-Cu-Oct2011-178.pdf
+│   │   │   │   ├── Antaike-Cu-Sep2011-177.pdf
+│   │   │   │   ├── Antaike-Macro-Q3-2011.pdf
+│   │   │   │   └── Chinese_Copper_Quarterly_Q32011.pdf
+│   │   │   ├── Antaike-2012
+│   │   │   │   ├── Antaike-Chinese_Copper_Quarterly_Q42011.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Apr2012-184.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Aug2012-188.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Dec2012-192.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Feb2012-182.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Jul2012-187.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Jun2012-186.pdf
+│   │   │   │   ├── Antaike-Cu-monthly-Sep2012-189.pdf
+│   │   │   │   ├── Antaike-CuQ1-2012-16apr12.pdf
+│   │   │   │   └── Antaike-CuQ2-2012-26jul12.pdf
+│   │   │   └── Antaike-2013
+│   │   │       ├── Antaike-Cu-monthly-Feb2013-194.pdf
+│   │   │       ├── Antaike-Cu-monthly-Jan2013-193.pdf
+│   │   │       ├── Antaike-Cu-monthly-Mar2013-195.pdf
+│   │   │       └── Antaike-CuQ4-2012-21jan12.pdf
+│   │   ├── Aurubis-Annual_Report_2011_12.pdf
+│   │   ├── Barclays
+│   │   │   ├── Barclays-Cu-scrap-16may11.pdf
+│   │   │   └── Barclays-Cu-substitution-11feb11.pdf
+│   │   ├── BME
+│   │   │   ├── Bloomsbury-Cu-Feb09.pdf
+│   │   │   ├── Bloomsbury-Cu-Oct09.pdf
+│   │   │   ├── BME-CopperBriefing_April 2012.pdf
+│   │   │   ├── BME Copper Consulting subscription-2012.pdf
+│   │   │   ├── BME copper presentation 04012010.pdf
+│   │   │   ├── BME copper presentation-text-04012010.pdf
+│   │   │   ├── BME-Cu--ICSG-sep10.pdf
+│   │   │   ├── BME-Cu-Intierra-1jul11.pdf
+│   │   │   ├── BME-Cu-IntierraVancouver18jan11.pdf
+│   │   │   ├── BME-Cu--sample-rep-nov10.pdf
+│   │   │   ├── Intierra-Copper Briefing Report_June 2012.pdf
+│   │   │   └── Intierra-Mining-projects-Objective Capital Sept 2010 revised.pdf
+│   │   ├── Brook Hunt
+│   │   │   ├── BH-2009
+│   │   │   │   ├── BrookHunt-Cu-1Q2009-25 mar09.pdf
+│   │   │   │   ├── BrookHunt-Cu-2Q2009-29jun09.pdf
+│   │   │   │   ├── BrookHunt-Cu-3Q2009-30sep09.pdf
+│   │   │   │   ├── BrookHunt-Cu-4Q2009-30dec09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-26mar09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-27Feb09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-29may09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30apr09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30jun09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30nov09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30oct09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30sep09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31aug09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31dec09.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31jul09.pdf
+│   │   │   │   └── BrookHunt-economy-Mar09.pdf
+│   │   │   ├── BH-2010
+│   │   │   │   ├── BH-CopperBalance-4Q2010.xls
+│   │   │   │   ├── BH-CopperConsumption-4Q2010.xls
+│   │   │   │   ├── BH-Outlook_for_Copper-present-10feb10.pdf
+│   │   │   │   ├── BrookHunt-Cu-1Q2010-30 mar10.pdf
+│   │   │   │   ├── BrookHunt-Cu-2Q2010-30jun10.pdf
+│   │   │   │   ├── BrookHunt-Cu-3Q2010-30sep10.pdf
+│   │   │   │   ├── BrookHunt-Cu-4Q2010-16dec10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-22dec10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-26feb10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-29oct10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30apr10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30jul10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30jun10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30nov10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30sep10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31aug10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31jan10.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31mar10.pdf
+│   │   │   │   └── BrookHunt-Cu-monthly-31may10.pdf
+│   │   │   ├── BH-2011
+│   │   │   │   ├── 8_LTO_Copper_Q1_2011_Data_Tables.zip
+│   │   │   │   ├── 8_LTO_Copper_Q2_2011_Data_Tables.zip
+│   │   │   │   ├── 8_LTO_Copper_Q3_2011_Data_Tables.zip
+│   │   │   │   ├── 8_LTO_Copper_Q4_2011_Data_Tables.zip
+│   │   │   │   ├── BrookHunt-Cu-1Q2011-25mar11.pdf
+│   │   │   │   ├── BrookHunt-Cu-2Q2011-23jun11.pdf
+│   │   │   │   ├── BrookHunt-Cu-3Q2011-23sep11.pdf
+│   │   │   │   ├── BrookHunt-Cu-4Q2011-15dec11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-22dec11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-28feb11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-29apr11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-29jul11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30jun11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30nov11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-30sep11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31aug11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31jan11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31mar11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31may11.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly-31oct11.pdf
+│   │   │   │   └── BrookHunt-Cu-substitution-7feb11.pdf
+│   │   │   ├── BH-2012
+│   │   │   │   ├── BrookHunt-Cu-1Q2012-26mar12.pdf
+│   │   │   │   ├── BrookHunt-Cu-2Q2012-28jun12.pdf
+│   │   │   │   ├── BrookHunt-Cu-3Q2012-21sep12.pdf
+│   │   │   │   ├── BrookHunt-Cu-4Q2012-14dec12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly10-31oct12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly11-30nov12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly12-21dec12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly1-31jan12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly2-29feb12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly3-30mar12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly4-30apr12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly5-31may12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly6-29jun12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly7-31jul12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly8-31aug12.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly9-28sep12.pdf
+│   │   │   │   ├── Economics
+│   │   │   │   │   ├── BH-Economic_December_2012.pdf
+│   │   │   │   │   ├── BH-Economic_November_2012.pdf
+│   │   │   │   │   ├── BH-Economic_October_2012.pdf
+│   │   │   │   │   ├── BH-LTO_Cu_Q3_2012_Economic_Forecasts.pdf
+│   │   │   │   │   └── BH-LTO_Cu_Q4_2012_Economic_Forecasts.pdf
+│   │   │   │   ├── Presentations
+│   │   │   │   │   ├── BH-African_Copper-10oct12.pdf
+│   │   │   │   │   ├── BH-ASEAN_Copper_Consumption-dec12.pdf
+│   │   │   │   │   ├── BH-Chile_Power_Insight_sep2012.pdf
+│   │   │   │   │   ├── BH-Copper_in_wind_power-24may12.pdf
+│   │   │   │   │   ├── BH-Cu-market-forTokyoForum_jun2012.pdf
+│   │   │   │   │   ├── BH-Economic_28Sep2012.pdf
+│   │   │   │   │   ├── BH-Glenstrata-King_of_the_Miners-17dec12.pdf
+│   │   │   │   │   ├── BH-Mines-Capital_Investment-10oct12.pdf
+│   │   │   │   │   └── BH-Mines-Capital_Investment_Map-10oct12.pdf
+│   │   │   │   └── Tables
+│   │   │   │       ├── BH-Cu-tables_Aug_2012.xls
+│   │   │   │       ├── BH-Cu-tables_Dec_2012.xls
+│   │   │   │       ├── BH-Cu-tables_July_2012.xls
+│   │   │   │       ├── BH-Cu-tables_June_2012.xls
+│   │   │   │       ├── BH-Cu-tables_Nov_2012.xls
+│   │   │   │       ├── BH-Cu-tables_Oct_2012.xls
+│   │   │   │       ├── BH-Cu-tables_Sep_2012.xls
+│   │   │   │       ├── BrookHunt-CuQ1-2012-Mar12.zip
+│   │   │   │       ├── BrookHunt-CuQ2-2012-Jun12.zip
+│   │   │   │       ├── BrookHunt-CuQ3-2012-Sep12.zip
+│   │   │   │       └── BrookHunt-CuQ4-2012-Dec12.zip
+│   │   │   ├── BH-2013
+│   │   │   │   ├── BrookHunt-Cu-monthly1-31jan13.pdf
+│   │   │   │   ├── BrookHunt-Cu-monthly2-28feb13.pdf
+│   │   │   │   ├── Economic
+│   │   │   │   │   ├── Economic_February_2013.pdf
+│   │   │   │   │   └── Economic_January_2013.pdf
+│   │   │   │   ├── Presentations
+│   │   │   │   │   ├── BH-FirstQuantum-review-9jan2013.pdf
+│   │   │   │   │   ├── BH-Glenstrata-King_of_the_Miners-dec2012.pdf
+│   │   │   │   │   ├── BH-taxation in the mining sector-28feb2013.pdf
+│   │   │   │   │   └── Wood_Mackenzie-Cu-exploration&mining_PDAC-3mar2013.pdf
+│   │   │   │   └── Tables
+│   │   │   │       ├── BH-Monthly1_January_2013.xls
+│   │   │   │       └── BH-Monthly2_February_2013.xls
+│   │   │   └── BrookHunt-CuQ4-2008-dec08.zip
+│   │   ├── Copper-costs.zip
+│   │   ├── CRU
+│   │   │   ├── CoppeQuarterlyIndustryMarketOutlookBrochure.pdf
+│   │   │   ├── CopperChinaFortnightly2009Sept11.pdf
+│   │   │   ├── CopperQuarterly2011JanData.zip
+│   │   │   ├── CopperQuarterly2011JanReport.zip
+│   │   │   ├── CopperStudies2009SubjectIndex.pdf
+│   │   │   ├── Copper Studies Dec09.pdf
+│   │   │   ├── CRU-2010
+│   │   │   │   ├── CopperAndCopperAlloyMillProductsMonitor2010Apr.pdf
+│   │   │   │   ├── CopperAndCopperAlloyMillProductsMonitor2010FebUpdate.zip
+│   │   │   │   ├── CopperAndCopperAlloyMillProductsMonitor2010Jun.pdf
+│   │   │   │   ├── CopperMonitor2010-1Feb.zip
+│   │   │   │   ├── CopperMonitor2010Apr.pdf
+│   │   │   │   ├── CopperMonitor2010Aug.pdf
+│   │   │   │   ├── CopperMonitor2010Jul.pdf
+│   │   │   │   ├── CopperMonitor2010Jun.pdf
+│   │   │   │   ├── CopperMonitor2010MarEarthquakeSpecial.pdf
+│   │   │   │   ├── CopperMonitor2010Mar.zip
+│   │   │   │   ├── CopperMonitor2010May.pdf
+│   │   │   │   ├── CopperMonitor2010Nov.pdf
+│   │   │   │   ├── CopperMonitor2010-Oct.pdf
+│   │   │   │   ├── CopperMonitor2010Sep.pdf
+│   │   │   │   ├── CopperQuarterly2010AprData.zip
+│   │   │   │   ├── CopperQuarterly2010AprExecSum.pdf
+│   │   │   │   ├── CopperQuarterly2010AprExecutiveSummary.pdf
+│   │   │   │   ├── CopperQuarterly2010AprReport.zip
+│   │   │   │   ├── CopperQuarterly2010JanExecutiveSummary.pdf
+│   │   │   │   ├── CopperQuarterly2010JanReport.zip
+│   │   │   │   ├── CopperQuarterly2010JulData.zip
+│   │   │   │   ├── CopperQuarterly2010JulExecSum.pdf
+│   │   │   │   ├── CopperQuarterly2010JulReport.zip
+│   │   │   │   ├── CopperQuarterly2010OctData.zip
+│   │   │   │   ├── CopperQuarterly2010OctExecSum.pdf
+│   │   │   │   ├── CopperQuarterly2010-Oct-ExecutivePreview.pdf
+│   │   │   │   ├── CopperQuarterly2010OctReport.zip
+│   │   │   │   ├── CopperSouthAmericaMonthly2010Mar.pdf
+│   │   │   │   ├── CopperWireCableAndWirerodMonitor2010-13January.pdf
+│   │   │   │   ├── CopperWireCableAndWirerodMonitor2010Jul.pdf
+│   │   │   │   ├── CRU-Brochure - Copper Long-Term Outlook 2010.pdf
+│   │   │   │   ├── CRU-Cu-China-2010Apr23.pdf
+│   │   │   │   ├── CRU-Cu-China-2010Mar26.pdf
+│   │   │   │   ├── CRU-Cu-China-2010nov26.pdf
+│   │   │   │   ├── CRU-Cu-China-2010oct15.pdf
+│   │   │   │   ├── CRU-Cu-monitor-15jan10.pdf
+│   │   │   │   ├── CRU-Cu-monitor-25mar10.pdf
+│   │   │   │   ├── CRU-Cu-wire-monit-13jan10.pdf
+│   │   │   │   └── CRU-Cu-wire-monit-3mar10.pdf
+│   │   │   ├── CRU-2011
+│   │   │   │   ├── CopperChinaFortnightly2011Jul15.pdf
+│   │   │   │   ├── CopperChinaFortnightly2011Jun17.pdf
+│   │   │   │   ├── CopperChinaFortnightly2011Oct10.pdf
+│   │   │   │   ├── CopperChinaFortnightly2011Sep23.pdf
+│   │   │   │   ├── CopperChina-stocks-2011Oct20.pdf
+│   │   │   │   ├── CopperMonitor2011AprData.xls
+│   │   │   │   ├── CopperMonitor2011Apr.pdf
+│   │   │   │   ├── CopperMonitor2011JulData.xls
+│   │   │   │   ├── CopperMonitor2011Jul.pdf
+│   │   │   │   ├── CopperMonitor2011Jun.pdf
+│   │   │   │   ├── CopperMonitor2011MarData.xls
+│   │   │   │   ├── CopperMonitor2011Mar.pdf
+│   │   │   │   ├── CopperMonitor2011MayData.xls
+│   │   │   │   ├── CopperMonitor2011May.pdf
+│   │   │   │   ├── CopperMonitor2011OctData.xls
+│   │   │   │   ├── CopperMonitor2011Oct.pdf
+│   │   │   │   ├── CopperMonitor2011SepData.xls
+│   │   │   │   ├── CopperMonitor2011Sep.pdf
+│   │   │   │   ├── CopperQuarterly2011AprData.zip
+│   │   │   │   ├── CopperQuarterly2011AprReport.zip
+│   │   │   │   ├── CopperQuarterly2011Jan.zip
+│   │   │   │   ├── CopperQuarterly2011JulData.zip
+│   │   │   │   ├── CopperQuarterly2011JulExecSum.pdf
+│   │   │   │   ├── CopperQuarterly2011JulReport.zip
+│   │   │   │   ├── CopperQuarterly2011OctData.zip
+│   │   │   │   ├── CopperQuarterly2011OctExecSum.pdf
+│   │   │   │   ├── CopperQuarterly2011OctPresentation.pdf
+│   │   │   │   ├── CopperQuarterly2011OctReport.zip
+│   │   │   │   ├── CopperQuarterlyBrochure.pdf
+│   │   │   │   ├── CRU-Oct2011-LME Week Preview-present.pdf
+│   │   │   │   └── Special Copper Market Update-23sep11.pdf
+│   │   │   ├── CRU-2012
+│   │   │   │   ├── CopperMarketOutlook2012OctData.zip
+│   │   │   │   ├── CopperQuarterly2012AprData.zip
+│   │   │   │   ├── CopperQuarterly2012Apr.pdf
+│   │   │   │   ├── CopperQuarterly2012JanData.zip
+│   │   │   │   ├── CopperQuarterly2012JanReport.zip
+│   │   │   │   ├── CopperQuarterly2012JulData.zip
+│   │   │   │   ├── CopperQuarterly2012JulPresentation.pdf
+│   │   │   │   ├── CopperQuarterly2012JulReport.pdf
+│   │   │   │   ├── CRU - Cesco Week 2012.pdf
+│   │   │   │   ├── CRU-China reports
+│   │   │   │   │   ├── CopperChinaFortnightly2012Apr27.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Aug03.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Aug17.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Aug31.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Dec07.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Dec21.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Jun22.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Mar30.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012May11.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Nov23.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Nov9.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Sep14.pdf
+│   │   │   │   │   ├── CopperChinaFortnightly2012Sep28.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Apr13.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Feb03.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Feb17.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Jan20.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Jul06.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Jul20.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Jun08.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Mar02.pdf
+│   │   │   │   │   ├── CRU-CopperChinaFortnightly2012Mar16.pdf
+│   │   │   │   │   └── CRU-CopperChinaFortnightly2012May25.pdf
+│   │   │   │   ├── CRU-CopperMarketOutlook2012OctReport.pdf
+│   │   │   │   ├── CRU-Copper Monitor
+│   │   │   │   │   ├── CopperMonitor2012AprData.xls
+│   │   │   │   │   ├── CopperMonitor2012Apr.pdf
+│   │   │   │   │   ├── CopperMonitor2012AugData.xls
+│   │   │   │   │   ├── CopperMonitor2012Aug.pdf
+│   │   │   │   │   ├── CopperMonitor2012DecData.xlsx
+│   │   │   │   │   ├── CopperMonitor2012Dec.pdf
+│   │   │   │   │   ├── CopperMonitor2012FebData.xls
+│   │   │   │   │   ├── CopperMonitor2012Feb.pdf
+│   │   │   │   │   ├── CopperMonitor2012JulData.xls
+│   │   │   │   │   ├── CopperMonitor2012Jul.pdf
+│   │   │   │   │   ├── CopperMonitor2012JunData.xls
+│   │   │   │   │   ├── CopperMonitor2012Jun.pdf
+│   │   │   │   │   ├── CopperMonitor2012MarData.xls
+│   │   │   │   │   ├── CopperMonitor2012Mar.pdf
+│   │   │   │   │   ├── CopperMonitor2012MayData.xls
+│   │   │   │   │   ├── CopperMonitor2012May.pdf
+│   │   │   │   │   ├── CopperMonitor2012NovData.xls
+│   │   │   │   │   ├── CopperMonitor2012Nov.pdf
+│   │   │   │   │   ├── CopperMonitor2012OctData.xls
+│   │   │   │   │   ├── CopperMonitor2012Oct.pdf
+│   │   │   │   │   └── CopperMonitor2012Sep.pdf
+│   │   │   │   ├── CRU-CopperQuarterly2012AprPresentation-28apr12.pdf
+│   │   │   │   ├── CRU-CopperQuarterly2012JanExecSum.pdf
+│   │   │   │   ├── CRU-CopperQuarterly2012JulExecSum.pdf
+│   │   │   │   ├── CRU-Copper studies
+│   │   │   │   │   ├── CopperStudies2012April-mining-projects.pdf
+│   │   │   │   │   ├── CopperStudies2012Aug-Chile-labor.pdf
+│   │   │   │   │   ├── CRU-ASEAN_Copper_Consumption-dec2012.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Aug-Reuters-poll.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Dec-comm-boom-Cu.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Jan-royalties.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Jun-by-products.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012March-China&mineprojects.pdf.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012May-labor-Chile.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Nov-LME-stocks.pdf
+│   │   │   │   │   ├── CRU-CopperStudies2012Sep-cables.pdf
+│   │   │   │   │   └── Royalties2011Tables.xlsx
+│   │   │   │   └── CRU-LME Week Preview-Oct12.pdf
+│   │   │   ├── CRU-2013
+│   │   │   │   ├── CopperMarketOutlook2013JanChapters.zip
+│   │   │   │   ├── CRU China reports-2013
+│   │   │   │   │   ├── CopperChinaFortnightly2013Jan04.pdf
+│   │   │   │   │   └── JPMorgan-Cu-China-jan2013.pdf
+│   │   │   │   └── CRU monthly Copper Monitor
+│   │   │   │       ├── CopperMonitor2013FebData.xlsx
+│   │   │   │       └── CopperMonitor2013Feb.pdf
+│   │   │   ├── CRU-CopperChinaFortnightly2009Dec04.pdf
+│   │   │   ├── CRU-Copper studies-mines-Dec09.pdf
+│   │   │   ├── CRU-Copper studies October.pdf
+│   │   │   ├── CRU-Cu-2Q09_Summary_24apr2009.pdf
+│   │   │   ├── CRU-Cu-3Q09-24jul2009.pdf
+│   │   │   ├── CRU-Cu-3Q09-Presentation-29Jul09.pdf
+│   │   │   ├── CRU-Cu-3Q2009-nov09
+│   │   │   │   └── CRU-CopperQuarterly2009-OctPresentation-nov09.pdf
+│   │   │   ├── CRU-Cu-4Q2008-oct08
+│   │   │   │   ├── Chapter 3-Balance&Prices-Oct08.pdf
+│   │   │   │   ├── Executive Summary October 2008.pdf
+│   │   │   │   └── Table of Contents October 2008.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly-2009Aug28.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly2009Dec18.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly2009Dec31.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly2009Nov06.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly2009Nov23.pdf
+│   │   │   ├── CRU-Cu-ChinaFortnightly-2009Sep25.pdf
+│   │   │   ├── CRU-Cu-mill-monit-12aug09.pdf
+│   │   │   ├── CRU-Cu-mill-monit-15apr09.pdf
+│   │   │   ├── CRU-Cu-mill-monit-15dec09.pdf
+│   │   │   ├── CRU-Cu-mill-monit-21oct09.pdf
+│   │   │   ├── CRU-Cu-monit-1apr09.pdf
+│   │   │   ├── CRU-Cu-monit-1aug09.pdf
+│   │   │   ├── CRU-Cu-monit-1dec09.pdf
+│   │   │   ├── CRU-Cu-monit-1jul09.pdf
+│   │   │   ├── CRU-Cu-monit-1jun09.pdf
+│   │   │   ├── CRU-Cu-monit-1oct09.pdf
+│   │   │   ├── CRU-Cu-monit-1sep09.pdf
+│   │   │   ├── CRU-Cu-monit-2nov09.pdf
+│   │   │   ├── CRU-Cu-Quarterly2009AprReport.zip
+│   │   │   ├── CRU-Cu-SAmerica-1oct09.pdf
+│   │   │   ├── CRU-Cu-SAmerica-26nov09.pdf
+│   │   │   ├── CRU-Cu-SAmerica-2nov09.pdf
+│   │   │   ├── CRU-Cu-SAmerica-3sep09.pdf
+│   │   │   ├── CRU-Cu-SAmerica-7aug09.pdf
+│   │   │   ├── CRU-Cu-Studies-mining-21sep09.pdf
+│   │   │   ├── CRU-Cu-wire-monit-1jul09.pdf
+│   │   │   ├── CRU-Cu-wire-monit-4mar09.pdf
+│   │   │   ├── CRU-Cu-wire-monit-4nov09.pdf
+│   │   │   ├── CRU-Cu-wire-monit-4sep09.pdf
+│   │   │   ├── CRU-Cu-wire-monit-6may09.pdf
+│   │   │   ├── CRU-Cu-Wirerod-2008
+│   │   │   │   ├── Ch-1_Consumption_&_Market_Trends.pdf
+│   │   │   │   ├── Ch-2_Trade.pdf
+│   │   │   │   ├── Ch-3_Wirerod_Production_&_Industry_Trends.pdf
+│   │   │   │   ├── Ch4_ Market_Forecast.pdf
+│   │   │   │   ├── Copper_Wirerod_August_Excel_Tables.xls
+│   │   │   │   ├── Copper_Wirerod_September-2008-T_of-C.pdf
+│   │   │   │   ├── CRU-Cu-Wirerod-Executive_Summary-2008.pdf
+│   │   │   │   ├── CRU-Wirerod-2008-Appendix_A-tables.pdf
+│   │   │   │   └── Flysheets.pdf
+│   │   │   ├── CRU-LME Preview Summary - Oct 2009.pdf
+│   │   │   └── CSNov09.pdf
+│   │   ├── GFMS
+│   │   │   ├── GFMS-Cu-Co-2009
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-6apr09.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-6nov09.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-7dec09.pdf
+│   │   │   │   ├── GFMS-forecast-Cu-13feb09.pdf
+│   │   │   │   ├── GFMS-forecast-Cu-18aug09.pdf
+│   │   │   │   ├── GFMS-forecast-Cu-29may09.pdf
+│   │   │   │   └── GFMS-forecast-Cu-30nov09.pdf
+│   │   │   ├── GFMS-Cu-Co-2010
+│   │   │   │   ├── Base Metals GFMS-One Year Forecast - May 2010 - Cu, Ni&Co.pdf
+│   │   │   │   ├── Copper Survey 2010 Press Release.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-12apr10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-12feb10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-14jan10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-4jun10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-4nov10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-4oct10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-6dec10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-7jul10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-7sep10.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-9aug10.pdf
+│   │   │   │   ├── GFMS Quarterly 3-Year Copper Forecast - April 2010.pdf
+│   │   │   │   ├── GFMS Quarterly 3-Year Copper Forecast - Aug2010.pdf
+│   │   │   │   └── GFMS Quarterly 3-Year Copper Forecast - Nov2010.pdf
+│   │   │   ├── GFMS-Cu-Co-2011
+│   │   │   │   ├── GFMS-BaseMetalsForecast-16dec2011.pdf
+│   │   │   │   ├── GFMS-BaseMetalsForecast-19oct2011.pdf
+│   │   │   │   ├── GFMS-BaseMetalsForecast-9nov2011.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-10apr11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-10feb11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-10jun11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-10mar11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-10may11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-11jul11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-16sep11.pdf
+│   │   │   │   ├── GFMS-BMMB-Cu, Ni&Co-7jan11.pdf
+│   │   │   │   ├── GFMS-Quarterly-Copper- Dec2011.pdf
+│   │   │   │   └── GFMS-Quarterly-Copper- Sep2011.pdf
+│   │   │   ├── GFMS-Cu-Co-2012
+│   │   │   │   ├── Base Metals One Year Forecast - April 2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - August 2012 - All Metals.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - Dec2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - February 2012 - All Metals.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - January 2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - July 2012 - All Metals.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - June 2012 - All Metals.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - March 2012 - All Metals.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - May 2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - Nov2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - Oct2012.pdf
+│   │   │   │   ├── Base Metals One Year Forecast - September 2012 - All metals.pdf
+│   │   │   │   ├── GFMS Quarterly Three Year Copper Forecast - April 2012.pdf
+│   │   │   │   ├── GFMS-Quaterly Three Year Copper Forecast - August 2012 .pdf
+│   │   │   │   └── GFMS-Quaterly Three Year Copper Forecast-Dec2012 .pdf
+│   │   │   └── GFMS-Cu-Co-2013
+│   │   │       └── Base Metals One Year Forecast - Jan2013 - All metals.pdf
+│   │   ├── ICSG
+│   │   │   ├── ICSG-2009_World_Copper_Factbook-nov09.pdf
+│   │   │   ├── ICSG Copper Bulletin 2009 12.pdf
+│   │   │   ├── ICSG Copper Bulletin-Oct08.pdf
+│   │   │   ├── ICSG-Cu-capacities-1feb10.pdf
+│   │   │   ├── ICSG-Cu-capacities-presrel-3sep10.pdf
+│   │   │   ├── ICSG-Cu-trends-countries-Apr09.pdf
+│   │   │   ├── ICSG-forecast-2010-15dec09.pdf
+│   │   │   ├── ICSG-forecast-2010-21apr2009.doc
+│   │   │   ├── ICSG-forecast-2010-5jun09.pdf
+│   │   │   ├── ICSG-forecast-2010-8oct09.pdf
+│   │   │   ├── ICSG-Meeting-Docs-2009-2011
+│   │   │   │   ├── EEC 27-4 End Use.pdf
+│   │   │   │   ├── EEC 27-5 Leading Economic Indicators.pdf
+│   │   │   │   ├── EEC 27-7 Work Program.pdf
+│   │   │   │   ├── EEC 27-8 UNCSD.pdf
+│   │   │   │   ├── EEC 27th - Provisional Agenda _Rev1.pdf
+│   │   │   │   ├── IAP London 2010 - Minutes.pdf
+│   │   │   │   ├── ICSG_EEC27_2.pdf
+│   │   │   │   ├── ICSG_EEC27_3.pdf
+│   │   │   │   ├── ICSG_EEC27_6.pdf
+│   │   │   │   ├── ICSG-IAP-Apr2011-Final Report.pdf
+│   │   │   │   ├── ICSG-meeting-29apr2010.pdf
+│   │   │   │   ├── Joint Seminar Agenda Oct 09 _Rev.1_.pdf
+│   │   │   │   ├── NDR ICSG 0911.pdf
+│   │   │   │   ├── STAT 34-2 Accuracy of Forecast.pdf
+│   │   │   │   ├── STAT 34-4 Report on progress in work program.pdf
+│   │   │   │   └── Statistical Cmtte 34th -  Provisional Agenda _Rev.pdf
+│   │   │   ├── ICSG monthly data for production & usage 2009 12.xls
+│   │   │   ├── ICSG-presrel-20aug09.pdf
+│   │   │   ├── ICSG-presrel-20jan10.pdf
+│   │   │   ├── ICSG-presrel-20mar09.pdf
+│   │   │   ├── ICSG-presrel-20oct09.pdf
+│   │   │   ├── ICSG-presrel-22dec09.pdf
+│   │   │   ├── ICSG-presrel-22feb10.pdf
+│   │   │   ├── ICSG-presrel-23nov09.pdf
+│   │   │   ├── ICSG-presrels-20feb2009.doc
+│   │   │   ├── ICSG-reports-2010
+│   │   │   │   ├── ICSG_24nov2010__forecast.pdf
+│   │   │   │   ├── ICSG_apr2010__forecast.pdf
+│   │   │   │   ├── ICSG Copper Bulletin 2010 01.pdf
+│   │   │   │   ├── ICSG Copper Bulletin 2010 02.pdf
+│   │   │   │   ├── ICSG-DRC-Cu-profile-mar10.pdf
+│   │   │   │   ├── ICSG Final World Forecast 2010-2012-sep10.xls
+│   │   │   │   ├── ICSG_june2010__forecast.pdf
+│   │   │   │   ├── ICSG-meetings-docs-2010
+│   │   │   │   │   ├── IAP 10-5 Minutes.pdf
+│   │   │   │   │   ├── ICSG-Joint Stats & EEC Committee Report-sep10.pdf
+│   │   │   │   │   └── ICSG-PressRelease 2010 Directory Copper First Use Capacity.doc
+│   │   │   │   ├── ICSG monthly data for production & usage 2010 02.xls
+│   │   │   │   ├── ICSG_oct2010__forecast.pdf
+│   │   │   │   ├── ICSG-presrels_2010_03.pdf
+│   │   │   │   ├── ICSG-presrels_2010_04.pdf
+│   │   │   │   ├── ICSG-presrels_2010_05.pdf
+│   │   │   │   ├── ICSG-presrels_2010_06.pdf
+│   │   │   │   ├── ICSG-presrels_2010_07.pdf
+│   │   │   │   ├── ICSG-presrels_2010_08.pdf
+│   │   │   │   ├── ICSG-presrels_2010_09.pdf
+│   │   │   │   ├── ICSG-presrels_2010_10.pdf
+│   │   │   │   ├── ICSG-presrels_2010_11.pdf
+│   │   │   │   ├── ICSG-presrels_2010_12.pdf
+│   │   │   │   ├── ICSG-presrels_year_book_2010-3aug10.pdf
+│   │   │   │   ├── ICSG-PressRel-Copper Scrap Report Aug2010.pdf
+│   │   │   │   ├── ICSG-PressRelease 2010 Directory Copper First Use Capacity.doc
+│   │   │   │   ├── ICSG semis and trade data 2010 02.xls
+│   │   │   │   ├── Insight on Physical Copper ETFs-dec2010.pdf
+│   │   │   │   └── Press Release ICSG Global Recyclables Survey 2010.pdf
+│   │   │   ├── ICSG-reports-2011
+│   │   │   │   ├── ICSG- 2011 Directory Cu First Use Capacity-jul11.doc
+│   │   │   │   ├── ICSG-2012-forecast-15apr11.pdf
+│   │   │   │   ├── ICSG-2012-forecast-1jul11.pdf
+│   │   │   │   ├── ICSG-2012-forecast-4oct11.pdf
+│   │   │   │   ├── ICSG-Cu-prod-capacity_2011_03.pdf
+│   │   │   │   ├── ICSG- Cu Use in China-feb11.pdf
+│   │   │   │   ├── ICSG-presrels(2010)_2011_03.pdf
+│   │   │   │   ├── ICSG-presrels_2011_01.pdf
+│   │   │   │   ├── ICSG-presrels_2011_02.pdf
+│   │   │   │   ├── ICSG-presrels_2011_04.pdf
+│   │   │   │   ├── ICSG-presrels_2011_05.pdf
+│   │   │   │   ├── ICSG-presrels_2011_06.pdf
+│   │   │   │   ├── ICSG-presrels_2011_07.pdf
+│   │   │   │   ├── ICSG-presrels_2011_08.pdf
+│   │   │   │   ├── ICSG-presrels_2011_09.pdf
+│   │   │   │   ├── ICSG-presrels_2011_10.pdf
+│   │   │   │   ├── ICSG-presrels_2011_12.pdf
+│   │   │   │   ├── ICSG Regulatory Developments Surveys 2008-2010.pdf
+│   │   │   │   └── ICSG-year_book_2011.pdf
+│   │   │   ├── ICSG-reports-2012
+│   │   │   │   ├── China Scrap 2012 Brochure Copper-Mar12.pdf
+│   │   │   │   ├── ICSG_2012_04__forecast-2013.pdf
+│   │   │   │   ├── ICSG_2012_07__forecast-2013.pdf
+│   │   │   │   ├── ICSG_2012_10__forecast-2013.pdf
+│   │   │   │   ├── ICSG_2012_11__forecast-2013.pdf
+│   │   │   │   ├── ICSG-2012_World_Copper_Factbook-jun12.pdf
+│   │   │   │   ├── ICSG-IMO Regulations-21nov2012.pdf
+│   │   │   │   ├── ICSG-presrels_2012_01.pdf
+│   │   │   │   ├── ICSG-presrels_2012_02.pdf
+│   │   │   │   ├── ICSG-presrels_2012_03.pdf
+│   │   │   │   ├── ICSG-presrels_2012_04.pdf
+│   │   │   │   ├── ICSG-presrels_2012_05.pdf
+│   │   │   │   ├── ICSG-presrels_2012_06.pdf
+│   │   │   │   ├── ICSG-presrels_2012_07.pdf
+│   │   │   │   ├── ICSG-presrels_2012_08.pdf
+│   │   │   │   ├── ICSG-presrels_2012_09.pdf
+│   │   │   │   ├── ICSG-presrels_2012_10.pdf
+│   │   │   │   ├── ICSG-presrels_2012_11.pdf
+│   │   │   │   ├── ICSG-presrels_2012_12.pdf
+│   │   │   │   ├── ICSG-presrels_year_book_2012.pdf
+│   │   │   │   ├── ICSG-Press Release 2012 Directory Copper First Use Capacity.doc
+│   │   │   │   └── ICSG-Statistical Com 40th-meeting-Oct12.pdf
+│   │   │   ├── ICSG-reports-2013
+│   │   │   │   ├── ICSG-presrels_2013_01.pdf
+│   │   │   │   ├── ICSG-presrels_2013_02.pdf
+│   │   │   │   └── ICSG-presrels_2013_03.pdf
+│   │   │   ├── ICSG semis and trade data 2009 12.xls
+│   │   │   ├── ICSG Statistical Yearbook 2008.pdf
+│   │   │   └── Presrels_online_database_ICSG-2012.doc
+│   │   ├── Metal Bulletin Research
+│   │   │   ├── MBR
+│   │   │   │   └── MBR-Cu-forecast_18Jan11_tab-1.gif
+│   │   │   ├── MBR_Cu-forecast_23feb10.xls
+│   │   │   ├── MBR_Cu-forecast_tab-21jul09.xls
+│   │   │   ├── MBR-Cu-market-2008-2012-tab-19jan10.doc
+│   │   │   ├── MBR-Cu-market-2008-2012-tab-21Jul09.doc
+│   │   │   └── MBR-Cu-market-2008-2012-tab-4nov09.doc
+│   │   ├── USGS-2011-copper-jan2012.pdf
+│   │   └── USGS-2012-copper-jan2013.pdf
+│   ├── Источники данных о МПГ
+│   │   ├── Годовые издания
+│   │   │   └── Mitsui
+│   │   │       └── январь
+│   │   │           ├── Annual price forecast - 18-01-2012.pdf
+│   │   │           ├── IndianDutyRise190112.pdf
+│   │   │           ├── MitsuiAnnual2012.pdf
+│   │   │           └── PriceCorrelations0112.pdf
+│   │   ├── Дневные издания
+│   │   │   └── GFMS
+│   │   │       ├── N0105pdf.pdf
+│   │   │       ├── N3004.pdf
+│   │   │       ├── NN0104.pdf
+│   │   │       ├── NN0204.pdf
+│   │   │       ├── NN0304.pdf
+│   │   │       ├── NN0501.pdf
+│   │   │       ├── NN0601.pdf
+│   │   │       ├── NN0604.pdf
+│   │   │       ├── NN0701.pdf
+│   │   │       ├── NN0801.pdf
+│   │   │       ├── NN0804.pdf
+│   │   │       ├── NN0901.pdf
+│   │   │       ├── NN0904.pdf
+│   │   │       ├── NN1003.pdf
+│   │   │       ├── NN1103.pdf
+│   │   │       ├── NN1201.pdf
+│   │   │       ├── NN1203.pdf
+│   │   │       ├── NN1301.pdf
+│   │   │       ├── NN1302.pdf
+│   │   │       ├── NN1303.pdf
+│   │   │       ├── NN1404.pdf
+│   │   │       ├── NN1501.pdf
+│   │   │       ├── NN1504.pdf
+│   │   │       ├── NN1601.pdf
+│   │   │       ├── NN1603.pdf
+│   │   │       ├── NN1604.pdf
+│   │   │       ├── NN1703.pdf
+│   │   │       ├── NN1704.pdf
+│   │   │       ├── NN1803.pdf
+│   │   │       ├── NN1901.pdf
+│   │   │       ├── NN1903.pdf
+│   │   │       ├── NN2001.pdf
+│   │   │       ├── NN2003.pdf
+│   │   │       ├── NN2004.pdf
+│   │   │       ├── NN2101.pdf
+│   │   │       ├── NN2104.pdf
+│   │   │       ├── NN2201.pdf
+│   │   │       ├── NN2204.pdf
+│   │   │       ├── NN2301.pdf
+│   │   │       ├── NN2303.pdf
+│   │   │       ├── NN2304.pdf
+│   │   │       ├── NN2402.pdf
+│   │   │       ├── NN2403.pdf
+│   │   │       ├── NN2404.pdf
+│   │   │       ├── NN2502.pdf
+│   │   │       ├── NN2503.pdf
+│   │   │       ├── NN2601.pdf
+│   │   │       ├── NN2602.pdf
+│   │   │       ├── NN2603.pdf
+│   │   │       ├── NN2701.pdf
+│   │   │       ├── NN2702.pdf
+│   │   │       ├── NN2703.pdf
+│   │   │       ├── NN2704.pdf
+│   │   │       ├── NN2804.pdf
+│   │   │       ├── NN2904.pdf
+│   │   │       ├── NN3003.pdf
+│   │   │       └── NN3103.pdf
+│   │   ├── Ежемесячные издания
+│   │   │   ├── Antaike
+│   │   │   │   └── PMM121.pdf
+│   │   │   ├── Deutsche Bank
+│   │   │   │   └── PGM ReportMar09.pdf
+│   │   │   ├── GFMS
+│   │   │   │   ├── 2008
+│   │   │   │   │   └── Market Parameters Report December 2008.pdf
+│   │   │   │   ├── 2009
+│   │   │   │   │   ├── Market Parameters Report April 2009.pdf
+│   │   │   │   │   ├── Market Parameters Report August 2009.pdf
+│   │   │   │   │   ├── Market Parameters Report February 2009.pdf
+│   │   │   │   │   ├── Market Parameters Report January 2009.pdf
+│   │   │   │   │   ├── Market Parameters Report July 2009.pdf
+│   │   │   │   │   └── Market Parameters Report June 2009.pdf
+│   │   │   │   ├── 2010
+│   │   │   │   │   ├── GFMS Newsletter Issue 37.pdf
+│   │   │   │   │   ├── PPS10 Press Release.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast February 2010 .pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast March 2010 .pdf
+│   │   │   │   │   └── RBS 22 April.pdf
+│   │   │   │   ├── 2011
+│   │   │   │   │   ├── Precious Metals One Year Forecast April 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast August 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast December 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast February 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast January 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast July 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast June 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast March 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast May 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast November 2011.pdf
+│   │   │   │   │   ├── Precious Metals One Year Forecast October 2011.pdf
+│   │   │   │   │   └── Precious Metals One Year Forecast September 2011.pdf
+│   │   │   │   └── 2012
+│   │   │   │       ├── Precious Metals One Year Forecast April 2012.pdf
+│   │   │   │       ├── Precious Metals One Year Forecast February 2012.pdf
+│   │   │   │       ├── Precious Metals One Year Forecast January 2012.pdf
+│   │   │   │       ├── Precious Metals One Year Forecast July 2012.pdf
+│   │   │   │       ├── Precious Metals One Year Forecast June 2012.pdf
+│   │   │   │       ├── Precious Metals One Year Forecast March 2012.pdf
+│   │   │   │       └── Precious Metals One Year Forecast May 2012.pdf
+│   │   │   └── Mitsui
+│   │   │       ├── 2011
+│   │   │       │   ├── август
+│   │   │       │   │   └── MitsuiMonthlyAug2011.pdf
+│   │   │       │   ├── декабрь
+│   │   │       │   │   ├── JlyMonitor1111.pdf
+│   │   │       │   │   └── MitsuiMonthlyNov2011.pdf
+│   │   │       │   ├── ноябрь
+│   │   │       │   │   └── MitsuiMonthlyOct2011.pdf
+│   │   │       │   └── сентябрь
+│   │   │       │       └── MitsuiMonthlySep2011.pdf
+│   │   │       └── 2012
+│   │   │           ├── 2012-07-19 MitsuiMonthly2012.pdf
+│   │   │           ├── Annual180112.pdf
+│   │   │           ├── JlyMonitor0412.pdf
+│   │   │           ├── MitsuiMonthlyFeb2012.pdf
+│   │   │           ├── MitsuiMonthlyJan2012.pdf
+│   │   │           ├── MitsuiMonthlyMar2012.pdf
+│   │   │           ├── PlatinumSupply0212.pdf
+│   │   │           ├── PolePositionQ42011.pdf
+│   │   │           └── RecyclingMonitor0212.pdf
+│   │   ├── Квартальные издания
+│   │   │   ├── CRU
+│   │   │   │   ├── 2006
+│   │   │   │   │   ├── GoldQ42006.pdf
+│   │   │   │   │   └── SilverQ42006.pdf
+│   │   │   │   ├── 2007
+│   │   │   │   │   ├── Dec 2007
+│   │   │   │   │   ├── June 2007
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2007JunReport.zip
+│   │   │   │   │   ├── Mar 2007
+│   │   │   │   │   │   └── PreciousMetaslQuarterly2007MarReport.zip
+│   │   │   │   │   ├── Quaterly
+│   │   │   │   │   │   ├── Executive Summary.pdf
+│   │   │   │   │   │   ├── GoldQ12007.pdf
+│   │   │   │   │   │   ├── PalladiumQ12007.pdf
+│   │   │   │   │   │   ├── PlatinumQ12007.pdf
+│   │   │   │   │   │   └── Silver.pdf
+│   │   │   │   │   └── Sep 2007
+│   │   │   │   │       └── PreciousMetalsQuarterly2007SepReport.zip
+│   │   │   │   ├── 2008
+│   │   │   │   │   ├── Dec 2008
+│   │   │   │   │   │   └── PreciousMetalQuarterly2008DecReport.zip
+│   │   │   │   │   ├── June 2008
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2008JulReport.zip
+│   │   │   │   │   ├── Mar 2008
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2008MarReport.zip
+│   │   │   │   │   └── Sep 2008
+│   │   │   │   │       └── PreciousMetalsQuarterly2008SepReport.zip
+│   │   │   │   ├── 2009
+│   │   │   │   │   ├── Dec 2009
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2009DecData.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2009DecExecutive Summary.pdf
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2009DecReport.zip
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2009Dec.zip
+│   │   │   │   │   ├── Jun 2009
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2009Jun.zip
+│   │   │   │   │   ├── Mar 2009
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2009Mar.zip
+│   │   │   │   │   └── Sep 2009
+│   │   │   │   │       └── PreciousMetalsQuarterly2009Sep.zip
+│   │   │   │   ├── 2010
+│   │   │   │   │   ├── Dec 2010
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2010Dec.zip
+│   │   │   │   │   ├── June2010
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010DataRegularUpdates.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010JunData.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010JunExecSum.pdf
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2010JunReport.zip
+│   │   │   │   │   ├── Mar 2010
+│   │   │   │   │   │   ├── GoldMineProductionDatabase.xls
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010DataRegularUpdatesMarch2010.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010DataRegularUpdates.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarContents.pdf
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarDataGold.xls
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarDataPalladium.xls
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarDataPlatinum.xls
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarDataSilver.xls
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarData.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010MarExecutiveSummary.pdf
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010Mar.pdf
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2010MarReport.zip
+│   │   │   │   │   └── Sep 2010
+│   │   │   │   │       ├── PreciousMetalsQuarterly2010DataRegularUpdates.zip
+│   │   │   │   │       ├── PreciousMetalsQuarterly2010SepData.zip
+│   │   │   │   │       ├── PreciousMetalsQuarterly2010SepExecSum.pdf
+│   │   │   │   │       ├── PreciousMetalsQuarterly2010SepReport.zip
+│   │   │   │   │       └── PreciousMetalsQuarterlyBrochureRevised.pdf
+│   │   │   │   ├── 2011
+│   │   │   │   │   ├── Dec 2011
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011DecData.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011DecExecSum.pdf
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011DecReport.zip
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2011SepDataRegularUpdates.zip
+│   │   │   │   │   ├── June 2011
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2010Brochure.pdf
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011DataRegularUpdates.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011JunData.zip
+│   │   │   │   │   │   ├── PreciousMetalsQuarterly2011JunExecSum.pdf
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2011JunReport.zip
+│   │   │   │   │   ├── Mar 2011
+│   │   │   │   │   │   └── PreciousMetalsQuarterly2011Mar.zip
+│   │   │   │   │   └── Sep 2011
+│   │   │   │   │       ├── PreciousMetalsQuarterly2011SepDataRegularUpdates.zip
+│   │   │   │   │       ├── PreciousMetalsQuarterly2011SepData.zip
+│   │   │   │   │       ├── PreciousMetalsQuarterly2011SepExecSum.pdf
+│   │   │   │   │       └── PreciousMetalsQuarterly2011SepReport.zip
+│   │   │   │   └── 2012
+│   │   │   │       ├── Jun 2012
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunChapters
+│   │   │   │       │   │   ├── AppxA.pdf
+│   │   │   │       │   │   ├── Ch1_Au.pdf
+│   │   │   │       │   │   ├── Ch2_Ag.pdf
+│   │   │   │       │   │   ├── Ch3_Pt.pdf
+│   │   │   │       │   │   ├── Ch4_Pd.pdf
+│   │   │   │       │   │   ├── ExecSum.pdf
+│   │   │   │       │   │   └── ToC.pdf
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunChapters.zip
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunContents.pdf
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunData
+│   │   │   │       │   │   ├── Ag_Tabs.xls
+│   │   │   │       │   │   ├── Au_Tabs.xls
+│   │   │   │       │   │   ├── GoldMineProductionDatabase.xls
+│   │   │   │       │   │   ├── Pd_Tabs.xls
+│   │   │   │       │   │   └── Pt_Tabs.xls
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunData.zip
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012JunExecSum.pdf
+│   │   │   │       │   └── PreciousMetalsQuarterly2012JunReport.pdf
+│   │   │   │       ├── Mar 2012
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012MarChapters.zip
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012MarContents.pdf
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012MarData.zip
+│   │   │   │       │   ├── PreciousMetalsQuarterly2012MarExecSum.pdf
+│   │   │   │       │   └── PreciousMetalsQuarterly2012MarReport.pdf
+│   │   │   │       └── Sep 2012
+│   │   │   │           ├── PreciousMetalsQuarterly2012SepChapters.zip
+│   │   │   │           ├── PreciousMetalsQuarterly2012SepContents.pdf
+│   │   │   │           ├── PreciousMetalsQuarterly2012SepData.zip
+│   │   │   │           ├── PreciousMetalsQuarterly2012SepExecSum.pdf
+│   │   │   │           └── PreciousMetalsQuarterly2012SepReport.pdf
+│   │   │   ├── Deutsche Bank
+│   │   │   │   ├── 2009
+│   │   │   │   │   └── CommoditiesQuarterly20090327.pdf
+│   │   │   │   └── 2011
+│   │   │   │       ├── 0900b8c084059fe1.pdf
+│   │   │   │       └── PGM Miners  4Q11.pdf
+│   │   │   ├── GFMS
+│   │   │   │   ├── 2011
+│   │   │   │   │   ├── Gold
+│   │   │   │   │   │   ├── GFMS Quarterly 3-Year Gold Forecast - August 2011.pdf
+│   │   │   │   │   │   ├── GFMS Quarterly 3-Year Gold Forecast - January 2011.pdf
+│   │   │   │   │   │   ├── GFMS Quarterly 3-Year Gold Forecast - May 2011.pdf
+│   │   │   │   │   │   └── Thomson Reuters GFMS Quarterly 3-Year Gold Forecast - November 2011.pdf
+│   │   │   │   │   ├── PGM
+│   │   │   │   │   │   ├── GFMS Quarterly 3-Year PGM Forecast-June.pdf
+│   │   │   │   │   │   ├── GFMS Quarterly 3-Year PGM Forecast October.pdf
+│   │   │   │   │   │   └── GFMS Quarterly 3-Year PGM Forecast.pdf
+│   │   │   │   │   └── Silver
+│   │   │   │   │       ├── GFMS Quarterly 3-Year Silver Forecast August.pdf
+│   │   │   │   │       ├── GFMS Quarterly 3-Year Silver Forecast Feb.pdf
+│   │   │   │   │       ├── GFMS Quarterly 3-Year Silver Forecast June.pdf
+│   │   │   │   │       └── Thomson Reuters GFMS Quarterly 3-Year Silver Forecast November.pdf
+│   │   │   │   └── 2012
+│   │   │   │       ├── Gold
+│   │   │   │       │   └── Thomson Reuters GFMS Quarterly 3-Year Gold Forecast 1Q.pdf
+│   │   │   │       ├── PGM
+│   │   │   │       │   └── GFMS Quarterly 3-Year PGM Forecast 1Q.pdf
+│   │   │   │       └── Silver
+│   │   │   │           └── Thomson Reuters GFMS Quarterly 3-Year Silver Forecast 1Q.pdf
+│   │   │   ├── Mitsubishi Corporation
+│   │   │   │   └── PGM-Qtly-Feb09.pdf
+│   │   │   └── Mitsui
+│   │   │       └── 2011
+│   │   │           └── PolePositionQ32011.pdf
+│   │   └── Недельные издания
+│   │       ├── BNP Paribas
+│   │       │   └── MMC 2011 09 16 gold index.pdf
+│   │       └── Mitsui
+│   │           ├── 2011
+│   │           │   ├── август
+│   │           │   │   └── CFTC8August2011.pdf
+│   │           │   ├── декабрь
+│   │           │   │   ├── CFTC03January2012.pdf
+│   │           │   │   ├── CFTC05December2011.pdf
+│   │           │   │   ├── CFTC12December2011.pdf
+│   │           │   │   └── CFTC19December2011.pdf
+│   │           │   ├── ноябрь
+│   │           │   │   ├── CFTC07November2011.pdf
+│   │           │   │   ├── CFTC14November2011.pdf
+│   │           │   │   ├── CFTC21November2011.pdf
+│   │           │   │   ├── CFTC28November2011.pdf
+│   │           │   │   └── JMReport1111.pdf
+│   │           │   ├── октябрь
+│   │           │   │   ├── CFTC03October2011.pdf
+│   │           │   │   ├── CFTC10October2011.pdf
+│   │           │   │   ├── CFTC17October2011 (3).pdf
+│   │           │   │   ├── CFTC24October2011.pdf
+│   │           │   │   └── CFTC31October2011.pdf
+│   │           │   └── сентябрь
+│   │           │       ├── CFTC12September2011.pdf
+│   │           │       ├── CFTC19September2011.pdf
+│   │           │       ├── CFTC26September2011.pdf
+│   │           │       └── CFTC5September2011.pdf
+│   │           └── 2012
+│   │               ├── апрель
+│   │               │   ├── CFTC02April2012.pdf
+│   │               │   ├── CFTC10April2012.pdf
+│   │               │   ├── CFTC17April2012.pdf
+│   │               │   └── CFTC24April2012.pdf
+│   │               ├── май
+│   │               │   ├── CFTC08May2012.pdf
+│   │               │   ├── CFTC15May2012.pdf
+│   │               │   └── CFTC30April2012.pdf
+│   │               ├── март
+│   │               │   ├── CFTC12March2012.pdf
+│   │               │   ├── CFTC19March2012.pdf
+│   │               │   └── CFTC5March2012.pdf
+│   │               ├── февраль
+│   │               │   ├── CFTC06February2012.pdf
+│   │               │   ├── CFTC13February2012.pdf
+│   │               │   └── CFTC27February2012.pdf
+│   │               └── январь
+│   │                   ├── CFTC09January2012.pdf
+│   │                   ├── CFTC16January2012.pdf
+│   │                   ├── CFTC23January2012.pdf
+│   │                   ├── CFTC30January2012.pdf
+│   │                   └── MitsuiForecast2012.pdf
+│   ├── Кобальт
+│   │   ├── Co-2013
+│   │   │   └── China
+│   │   │       ├── Antaike-MinorMetals154-Jan2013.pdf
+│   │   │       ├── Antaike-MinorMetals155-Feb2013.pdf
+│   │   │       └── Antaike-MinorMetals156-Mar2013.pdf
+│   │   ├── NiCoMo-MetalPages-2013
+│   │   │   ├── Ambatovy-rep.pdf
+│   │   │   ├── Co-market-CRU-PKotseras.pdf
+│   │   │   └── Stainless-outlook.pdf
+│   │   └── Со-2012
+│   │       ├── China
+│   │       │   ├── Antaike-MinorMetals149-Aug2012.pdf
+│   │       │   └── Antaike-MinorMetals150-Sep2012.pdf
+│   │       └── Co-CRU-2012
+│   │           ├── CobaltOutlook2012Chapters.zip
+│   │           ├── CobaltOutlook2012Data.xls
+│   │           ├── CobaltOutlook2012DecUpdateData.xls
+│   │           ├── CobaltOutlook2012DecUpdatePresentation.pdf
+│   │           ├── CobaltOutlook2012ExecSum.pdf
+│   │           └── CobaltOutlook2012Report.pdf
+│   ├── МПГ
+│   │   ├── CRU
+│   │   │   └── Sep 2012
+│   │   │       ├── PreciousMetalsQuarterly2012SepChapters.zip
+│   │   │       ├── PreciousMetalsQuarterly2012SepContents.pdf
+│   │   │       ├── PreciousMetalsQuarterly2012SepData.zip
+│   │   │       ├── PreciousMetalsQuarterly2012SepExecSum.pdf
+│   │   │       └── PreciousMetalsQuarterly2012SepReport.pdf
+│   │   └── Mitsui
+│   │       ├── Annual price forecast - 18-01-2012.pdf
+│   │       ├── IndianDutyRise190112.pdf
+│   │       ├── MitsuiAnnual2012.pdf
+│   │       └── PriceCorrelations0112.pdf
+│   ├── Фолкер Борхардт_ИСПОЛЬЗОВАНИЕ ПЕРЕДОВОЙ ТЕХНОЛОГИИ ДЛЯ СУШКИ (рус).docx
+│   └── Хоменко_Неравновесная эволюционная термодинамика.pdf
+├── Обзоры
+│   ├── BCL 2011.pdf
+│   ├── BIM при подземном проектировании (обзор источников).docx
+│   ├── Bindura_2010.pdf
+│   ├── Cerro Matoso.docx
+│   ├── Cu 2011.pdf
+│   ├── Cunico Resources.pdf
+│   ├── Las Cruces (последний вариант).docx
+│   ├── NPI_2013.pdf
+│   ├── Sheba's Ridge.pdf
+│   ├── Tati Nkomati Cu conc.pdf
+│   ├── Австралия_никель_2011.pdf
+│   ├── Автоматизация в горной отрасли (2019).docx
+│   ├── Армировка.rar
+│   ├── Брикеты.docx
+│   ├── Вдувание дисперсного сырья в ванну расплава.docx
+│   ├── Ведущие производители Ni, Cu,Co и МПГ.pdf
+│   ├── Гидроизоляциооные перемычки.docx
+│   ├── Глубокие рудники_2017.pdf
+│   ├── Закладка_май2018.docx
+│   ├── Закладочные комплексы 2017.pdf
+│   ├── Зарубежная практика складирования руды при открытой добыче как метод усреднения.pdf
+│   ├── Зарубежный и отечественный опыт флотации шлаков медеплавильного производства.docx
+│   ├── ИС-3-2017. Никелевая продукция.docx
+│   ├── ИС-4-2017 Краткий обзор медно-никелевых обогатительных фабрик.pdf
+│   ├── Использование хвостов обогащения в качестве составляющих закладочных смесей.docx
+│   ├── Испытания замкнутого цикла (с добавкой).docx
+│   ├── Карб Fe.docx
+│   ├── Краткий обзор современного передового мирового опыта проектирования и применяемого оборудования подземного комплекса.docx
+│   ├── Куба_железо_2012.pdf
+│   ├── Куба_ПунтаГорда_2018.docx
+│   ├── Куба_Хром_2012.pdf
+│   ├── Литий 2010.pdf
+│   ├── Материалы футеровки 2021.docx
+│   ├── Медные порошки.pdf
+│   ├── Медный купорос.pdf
+│   ├── Мельницы_июль 12.pdf
+│   ├── МЕЛЬНИЦЫ_ПЧ_2012.pdf
+│   ├── Металлургический комплекс Уэльва.docx
+│   ├── Методы очистки шахтных вод.docx
+│   ├── Минерально-сырьевая база Австралии.pdf
+│   ├── Мышьяк в Cu конц.pdf
+│   ├── Наилучшие доступные технологии последний вариант 20.08.docx
+│   ├── Низкопрофильная и узкопрофильная горная техника.docx
+│   ├── Новые медные проекты.pdf
+│   ├── Новые проекты производства никеля и формирование стурктуры новостей.pdf
+│   ├── Обеднение_шлаков.docx
+│   ├── обзор Мировая практика электрического рафинирования черновых медных анодов.rar
+│   ├── Обзор. ОВЭ от 06.03.2019.docx
+│   ├── Обзор пеработка медно-никелевых штейнов (обжиг-выщелачивание) фул.docx
+│   ├── Обзор технических решений в области электролитического производства никеля и меди.docx
+│   ├── Обогащение ОИП - 02 -2018.pdf
+│   ├── Огнеупорные материалы, используемые для футеровки металлургических печей медного производства.docx
+│   ├── ОИ - 1 - 2016  Диспергирование.pdf
+│   ├── ОИ - 2 - 2016  Извлечение благородных металлов из шламов и шлаков металлургического производсва.pdf
+│   ├── ОИП-01-2022 Обзор существующих технологий получения сульфатов никеля и кобальта.docx
+│   ├── ОИП-02-2022 Применение синтетического ангидрита (оконч).docx
+│   ├── ОИП – 03 – 2021 Способы получения катодных материалов с никелем и кобальтом для ЛИБ.docx
+│   ├── ОИП-03-2022 Рудоподготовка дробление-измельчение.docx
+│   ├── ОИП-04-2019 Новые рудники бедной сульфидной Cu-Ni руды.docx
+│   ├── ОИП-04-2022 Удаление свинца.docx
+│   ├── ОИП-05-2019 Параметры Cu EW.docx
+│   ├── ОИП-05-2022 Тенденции и изменения в плавке никелвых сульфидных концентратов (обновление 2025).docx
+│   ├── ОИП-05-2022 Тенденции и изменения в плавке никелевых сульфидных концентратов.docx
+│   ├── ОИП-06-2019 Медная отрасль.docx
+│   ├── ОИП-06-2022 Технологии производства лития из рудного сырья.docx
+│   ├── ОИП-07-2022 Исследования по обеднению никелевых конвертерных шлаков.docx
+│   ├── Особенности обогащения Pb-Zn и Cu руд с высоким содержанием углерода.docx
+│   ├── Очистка от Fe 2020.docx
+│   ├── Переработка Cu-Ni шлаков (2024).docx
+│   ├── Переработка Cu шлаков (2024).docx
+│   ├── Переработка драг содержащих концентратов.docx
+│   ├── Переработка отработанных литий-ионных батарей ОИП 01-2021.docx
+│   ├── Предприятие Mount Keith.pdf
+│   ├── Применение синтетического ангидрита.docx
+│   ├── Примеры схем  ОФ.pdf
+│   ├── Проблемы ввода в строй новых никелевых проектов 2016.pdf
+│   ├── Проблемы выделения элементарной серы.pdf
+│   ├── ПРОБЛЕМЫ_Гидромет.pdf
+│   ├── Проекты_переработки_бедных_сульфидных_руд.pdf
+│   ├── Распределение Au, Ag и МПГ между меднымникелевым штейном и шлаком.docx
+│   ├── Рынок РЗМ 2011.pdf
+│   ├── Самовозгорание сульфидной пыли.pdf
+│   ├── Сборный обзор. Pb и Zn.docx
+│   ├── Сверхтонкое_измельчение_2012.pdf
+│   ├── Свинецовый концентрат.docx
+│   ├── Смеш_гидроксиды.pdf
+│   ├── Современные способы переработки свинцово-цинкового сырья.pdf
+│   ├── Соли железа.pdf
+│   ├── Справка. Методы конц-я SO2.pdf
+│   ├── Справка МПГ 2011.pdf
+│   ├── СУШКА_2020_оконч.docx
+│   ├── Термические способы переработки твердых отходов.docx
+│   ├── Термообогащение сульфидных Ni-содержащих материалов.docx
+│   ├── ТИ-1-2017. Завод Long Harbour.pdf
+│   ├── ТИ-5-2017. Кучное выщелачивание в условиях холодного климата.pdf
+│   ├── ТИ Озонирование промышленных стоков.docx
+│   ├── ТИ. Печи КС.docx
+│   ├── Удаление SO2 2018.docx
+│   ├── Хлорное выщелачивание ОИП 02-2024.docx
+│   ├── Цианидное выщелачивание МПГ.docx
+│   ├── Цинк Технологии производства.docx
+│   ├── Чугун, мини-домны.doc
+│   ├── Экстракция элементной серы из дисперсных материалов органическими или иными растворителями.docx
+│   └── Электроэкстракция никеля. Влияние состава электролита.docx
+└── Статьи
+    ├── 10 Статья по ХВ МФ-2025-14.docx
+    ├── 11 KorzhakovAA 811.docx
+    ├── 12 RUS.docm
+    ├── 13 Приложение. Статья.pdf
+    ├── 14 Влияние на здание сейсмического действия взрывов и других факторов (ИТОГ_2).docx
+    ├── 15 Исследования составов продуктов передела медеочистки ОРИД и фильтрации пульпы медеочистки.docx
+    ├── 16 Статья для рецензирования Ахтямов К.Д., Фазылов И.Р..docx
+    ├── 17 ИССЛЕДОВАНИЕ ВЛИЯНИЯ ТЕМПЕРАТУРНОГО РЕЖИМА ПРОЦЕССА ОБЕДНЕНИЯ ШЛАКА НА КОАЛЕСЦЕНЦИЮ ЧАСТИЦ МЕТАЛЛИЧЕСКОЙ ФАЗЫ.docx
+    ├── 18 Статья потенциал удароропасности.docx
+    ├── 19 Статья по хлорированию - ГОТОВО.docx
+    ├── 1 Моделирование тектонических нарушений с применением связей конечной жёсткости с интеграцией в CAE Fidesys (002).docx
+    ├── 20 Применение современных способов контроля процессов для повышения технико-экономических показателей производства.docx
+    ├── 21 Статья фидер корр.docx
+    ├── 22 Статья .docm
+    ├── 23 О_ВЛИЯНИИ_ОДНОРОДНОСТИ_ПОРОД_НА_УДАРООПАСНОСТЬ_МЕСТОРОЖДЕНИЙ.docx
+    ├── 24 Статья.docx
+    ├── 25 Статья - Бикетова Л.В. (ЛГМ).docx
+    ├── 26 Статья - Великая Т.И. (ИАЦ).docx
+    ├── 27 Статья - Владимиров Е.С. (ЛПМ).docx
+    ├── 28 Статья - Клименко И.В. (ЛГМ).docx
+    ├── 29 Статья - Косов Я.И. (ЛГМ).docx
+    ├── 2 Lukanina.pdf
+    ├── 30 Статья - Лисаков Ю.Н. (ЛГМ).docx
+    ├── 31 Статья - Савинова Ю.А. (ЛПМ).docx
+    ├── 32 Статья - Салтыков П.М. (ЛГМ).docx
+    ├── 33 Статья - Хашковская Т.Н..docx
+    ├── 34 Статья - Яковлева Л.Е. (ИАЦ).doc
+    ├── 35 Динамический_метод_расчета_каркаса_промышленного_здания_на_действие_сейсмической_нагрузки_17-экспертиза.docx
+    ├── 36 Статья_Готовая..pdf
+    ├── 37 Статья шахта Ангидрит рудника Кайерканский (1).docx
+    ├── 38 Статья ЦМ_В АО Кольская ГМК получены первые слитки аффинированных металлов.docx
+    ├── 39 ИССЛЕДОВАНИЕ ПЕРСПЕКТИВНЫХ СОСТАВОВ ДЛЯ ОТЛИВКИ МЕДНЫХ АНОДОВ.docx
+    ├── 39 Статья_Применение сульфита натрия для осаждения Au из Pt-Pd растворов сложного состава.docx
+    ├── 3 Статья РО_СС_2 (002).docm
+    ├── 40 Анализ аффинированных СЕРЕБРА и ПЛАТИНЫ. ЦВЕТНЫЕ МЕТАЛЛЫ rev 22-05-23.docx
+    ├── 41 Оценка физико-механических свойств горных пород при применении противоуд....docx
+    ├── 42 Статья (получение ангидрита из гипса техногенного происхождения) 09.06.22.doc
+    ├── 43 Повышение селективности концентратов МПГ в химико-металлургическом цехе КГМК.docx
+    ├── 44 ИССЛЕДОВАНИЕ ПРОЦЕССА ГРАНУЛЯЦИИ МЕДНО-НИКЕЛЕВЫХ ШТЕЙНОВ.docx
+    ├── 45 Статья. Магнитная сепарация. Часть 1.docx
+    ├── 46 Статья. Магнитная сепарация. Часть 2.docx
+    ├── 47 Трубчатые печи статья 1.2.docx
+    ├── 48 Поведение силикатной составляющей при переработке Ni к-та -в редакцию Цв.металлы.docx
+    ├── 49 Моделирование разгрузки.docx
+    ├── 4 Doping NCM pCAM article.docx
+    ├── 50 Статья адаптация геометрии.docx
+    ├── 51 Платонов-Цымбулов 1.doc
+    ├── 52 Solid household and industrial waste paper 28-09-2021-rus.docx
+    ├── 53 Статья - Время жизни алюмооксидных катализаторов конверсии восстановленного сернистого газа печи Ванюкова.doc
+    ├── 54 Поведение селена и теллура при электроэкстракции меди.docx
+    ├── 55 Приложение. Текст статьи.docx
+    ├── 56 Статья Васильев (вариант на печать).doc
+    ├── 57 Статья- Новожилова О.С. (ЛПМ).docx
+    ├── 58 Статья Электроды.docx
+    ├── 59 ТНК МЕДНОГО НИКЕЛЬСОДЕРЖАЩЕГО СЫРЬЯ.docx
+    ├── 5 Статья для ГЖ №1.docx
+    ├── 6 Влияние различных факторов на окисление железа, часть 2 v3.docx
+    ├── 7 Хранение САМ_версия 25.05.20.docx
+    ├── 8 Статья_ЦМ.docx
+    └── 9 статья (2).docx
+
+210 directories, 1454 files
